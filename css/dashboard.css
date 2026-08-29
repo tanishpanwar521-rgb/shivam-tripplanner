@@ -1,0 +1,502 @@
+/* Dashboard Base Layout */
+body.dashboard-page {
+    display: flex;
+    min-height: 100vh;
+    background-color: var(--bg-color, #f4f7f6);
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 260px;
+    background: var(--glass-bg, rgba(255, 255, 255, 0.7));
+    backdrop-filter: blur(10px);
+    border-right: 1px solid var(--border-color, rgba(255,255,255,0.2));
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding: 20px 0;
+    z-index: 100;
+}
+
+.sidebar .logo {
+    padding: 0 20px;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-color, #ff6b6b);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sidebar .logo img {
+    width: 30px;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+
+.nav-links li {
+    margin-bottom: 5px;
+}
+
+.nav-links a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 25px;
+    color: var(--text-color, #333);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background: var(--primary-color, #ff6b6b);
+    color: #fff;
+    border-radius: 0 25px 25px 0;
+    margin-right: 20px;
+}
+
+.user-profile {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid var(--border-color, rgba(0,0,0,0.1));
+}
+
+.user-profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-profile h4 {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.user-profile p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+/* Dashboard Content Area */
+.dashboard-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow-y: auto;
+    background: var(--bg-color, #f4f7f6);
+}
+
+.dashboard-content .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    background: var(--glass-bg, rgba(255, 255, 255, 0.7));
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    border-bottom: 1px solid var(--border-color, rgba(255,255,255,0.2));
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background: rgba(255,255,255,0.6);
+    border-radius: 20px;
+    padding: 5px 15px;
+    width: 300px;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.search-bar input {
+    border: none;
+    background: transparent;
+    padding: 8px;
+    outline: none;
+    width: 100%;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.notification-btn {
+    background: #fff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    cursor: pointer;
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: var(--primary-color, #ff6b6b);
+    color: white;
+    font-size: 0.7rem;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dashboard-main {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Section Hiding/Showing logic */
+.dashboard-section, .dashboard-overview {
+    display: none;
+    animation: fadeIn 0.4s ease forwards;
+}
+
+.dashboard-section.active, .dashboard-overview.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--text-color, #333);
+}
+
+.section-tag {
+    font-size: 0.8rem;
+    color: var(--primary-color, #ff6b6b);
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Grid Layouts for Sections */
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.expense-card {
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.expense-card:hover {
+    transform: translateY(-5px);
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+}
+
+.expense-card i {
+    font-size: 2.2rem;
+    color: var(--primary-color, #ff6b6b);
+    margin-bottom: 15px;
+}
+
+.expense-card h4 {
+    margin: 0 0 10px 0;
+    color: #666;
+    font-weight: 500;
+}
+
+.expense-card h2 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #333;
+}
+
+.expense-card.total {
+    background: linear-gradient(135deg, var(--primary-color, #ff6b6b), #ff8e8b);
+    color: #fff;
+    border: none;
+}
+
+.expense-card.total i, .expense-card.total h4, .expense-card.total h2 {
+    color: #fff;
+}
+
+/* Timelines and Lists */
+.booking-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.timeline-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.timeline-card:hover {
+    transform: translateX(10px);
+}
+
+.timeline-date {
+    text-align: center;
+    min-width: 60px;
+    border-right: 2px solid var(--border-color, rgba(0,0,0,0.1));
+    padding-right: 20px;
+}
+
+.timeline-date h2 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: var(--primary-color, #ff6b6b);
+}
+
+.timeline-date span {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #888;
+}
+
+.timeline-content {
+    flex: 1;
+}
+
+.timeline-content h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.2rem;
+}
+
+.timeline-content p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.status {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.status.confirmed { background: #e8f5e9; color: #2e7d32; }
+.status.upcoming { background: #e3f2fd; color: #1565c0; }
+.status.reserved { background: #fff3e0; color: #ef6c00; }
+
+.primary-btn {
+    background: var(--primary-color, #ff6b6b);
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.primary-btn:hover { background: #e55a5a; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(255,107,107,0.3); }
+
+.secondary-btn {
+    background: transparent;
+    color: var(--primary-color, #ff6b6b);
+    border: 1px solid var(--primary-color, #ff6b6b);
+    padding: 8px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover { background: var(--primary-color, #ff6b6b); color: white; }
+
+/* Grid specific to hotels/restaurants */
+.reservation-grid, .restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.reservation-card, .restaurant-booking {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.reservation-card:hover, .restaurant-booking:hover {
+    transform: translateY(-5px);
+}
+
+.reservation-card img, .restaurant-booking img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.reservation-info, .restaurant-info {
+    padding: 20px;
+}
+
+.reservation-info h3, .restaurant-info h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.2rem;
+}
+
+.reservation-info > p, .restaurant-info > p {
+    margin: 0;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.reservation-info ul, .restaurant-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.reservation-info li, .restaurant-info li {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.reservation-info li i, .restaurant-info li i {
+    color: var(--primary-color, #ff6b6b);
+    width: 16px;
+    text-align: center;
+}
+
+.reservation-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.outline-btn {
+    background: transparent;
+    border: 1px solid #ddd;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    color: #555;
+    transition: 0.3s;
+}
+.outline-btn:hover {
+    border-color: #999;
+    background: #f9f9f9;
+}
+
+/* VIP and Taxi */
+.darshan-ticket, .taxi-booking {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    border-radius: 15px;
+}
+.ticket-left, .booking-icon {
+    font-size: 3.5rem;
+    color: var(--primary-color, #ff6b6b);
+    padding: 0 10px;
+}
+.ticket-center, .booking-details {
+    flex: 1;
+}
+.ticket-center h3, .booking-details h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.3rem;
+}
+.ticket-center p, .booking-details p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .overview-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    body.dashboard-page { flex-direction: column; overflow: auto; }
+    .sidebar { 
+        width: 100%; 
+        height: auto; 
+        border-right: none; 
+        border-top: 1px solid rgba(0,0,0,0.1); 
+        padding: 10px; 
+        position: fixed; 
+        bottom: 0; 
+        z-index: 100; 
+        flex-direction: row; 
+        justify-content: space-around; 
+        background: rgba(255, 255, 255, 0.95); 
+    }
+    .nav-links { display: flex; justify-content: space-around; width: 100%; }
+    .nav-links li { margin: 0; flex: 1; text-align: center; }
+    .nav-links a { padding: 10px; flex-direction: column; gap: 5px; font-size: 0.75rem; justify-content: center; }
+    .nav-links a.active { border-radius: 10px; margin: 0; }
+    .nav-links a span { display: none; }
+    .sidebar .logo, .user-profile { display: none; }
+    .dashboard-content { margin-bottom: 70px; height: auto; overflow: visible; }
+    .header { padding: 15px; }
+    .search-bar { width: auto; flex: 1; margin-right: 15px; }
+    .dashboard-main { padding: 20px; }
+    .overview-grid { grid-template-columns: 1fr; }
+    .darshan-ticket, .taxi-booking { flex-direction: column; text-align: center; }
+    .ticket-left, .booking-icon { border-bottom: 1px solid #eee; padding-bottom: 15px; margin-bottom: 5px; width: 100%; }
+}

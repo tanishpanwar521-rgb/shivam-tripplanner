@@ -1,0 +1,1936 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+ <!-- =========================================
+ META TAGS
+ ========================================== -->
+
+ <meta charset="UTF-8">
+
+ <meta name="viewport"
+ content="width=device-width, initial-scale=1.0">
+
+ <meta name="description"
+ content="Calculate your complete Ujjain trip budget with hotels, Darshan, restaurants, taxi fares and shopping expenses.">
+
+ <meta name="keywords"
+ content="Trip Budget Calculator, Ujjain Calculator, Travel Budget">
+
+ <meta name="author"
+ content="Ujjain Trip Planner">
+
+ <meta name="theme-color"
+ content="#ff9800">
+
+ <!-- =========================================
+ TITLE
+ ========================================== -->
+
+ <title>
+
+ Smart Budget Calculator | Ujjain Trip Planner
+
+ </title>
+
+ <!-- =========================================
+ FAVICON
+ ========================================== -->
+
+ <link rel="icon"
+ href="assets/images/temples/mahakaleshwar.jpeg">
+
+ <!-- =========================================
+ GOOGLE FONTS
+ ========================================== -->
+
+ <link rel="preconnect"
+ href="https://fonts.googleapis.com">
+
+ <link rel="preconnect"
+ href="https://fonts.gstatic.com"
+ crossorigin>
+
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+ rel="stylesheet">
+
+ <!-- =========================================
+ FONT AWESOME
+ ========================================== -->
+
+ <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+ <!-- =========================================
+ AOS
+ ========================================== -->
+
+ <link rel="stylesheet"
+ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+ <!-- =========================================
+ SWIPER
+ ========================================== -->
+
+ <link rel="stylesheet"
+ href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+ <!-- =========================================
+ CHART.JS
+ ========================================== -->
+
+ <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+ <!-- =========================================
+ CSS
+ ========================================== -->
+
+ <link rel="stylesheet"
+ href="css/style.css">
+
+ <link rel="stylesheet"
+ href="css/responsive.css">
+
+ <link rel="manifest" href="manifest.json">
+ <meta name="theme-color" content="#ff9933">
+ <link rel="apple-touch-icon" href="assets/icons/logo.png">
+</head>
+
+<body class="calculator-page">
+
+<!-- =========================================
+ PAGE START
+========================================== -->
+
+<!--=========================================================
+ HEADER
+==========================================================-->
+
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <header class="header">
+ <nav class="navbar">
+ <a href="index.html" class="logo">
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+ <span>Ujjain Trip Planner</span>
+ </a>
+ <ul class="nav-links">
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ <div class="menu-toggle" id="menuToggle">
+ <i class="fas fa-bars"></i>
+ </div>
+ </nav>
+ </header>
+
+ <aside class="mobile-menu">
+ <div class="mobile-header">
+ <h2>Menu</h2>
+ <i class="fa-solid fa-xmark close-menu"></i>
+ </div>
+ <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <div class="mobile-buttons">
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ </div>
+ </aside>
+
+ <div class="overlay"></div>
+
+<!--=========================================================
+ MOBILE MENU OVERLAY
+==========================================================-->
+
+<div class="mobile-overlay"
+ id="mobileOverlay"></div>
+
+ <!--=========================================================
+ HERO SECTION
+==========================================================-->
+
+<section class="calculator-hero">
+
+ <div class="hero-overlay"></div>
+
+ <!-- RESPONSIVE HERO VIDEO -->
+ <video class="hero-video" autoplay muted loop playsinline id="hero-video-element">
+ <source id="hero-video-source" src="" type="video/mp4">
+ </video>
+ <script>
+ (function() {
+ var videoSrc = window.innerWidth <= 768 
+ ? "assets/videos/shotbyanurag_-20260829-0001.mp4" 
+ : "assets/videos/harshfilm.10-20260810-0001.mp4";
+ document.getElementById("hero-video-source").src = videoSrc;
+ var videoElement = document.getElementById("hero-video-element");
+ videoElement.load();
+ })();
+ </script>
+
+ <div class="container">
+
+ <div class="hero-content"
+ data-aos="fade-up">
+
+ <span class="hero-badge">
+
+ 💰 Smart Budget Calculator
+
+ </span>
+
+ <h1>
+
+ Calculate Your Perfect
+
+ <span>Ujjain Trip Budget</span>
+
+ </h1>
+
+ <p>
+
+ Instantly estimate your travel expenses including hotels,
+ Darshan, food, taxi, shopping, sightseeing and more.
+ Plan smarter and travel stress-free.
+
+ </p>
+
+ </div>
+
+ <!--=====================================
+ CALCULATOR FORM
+ ======================================-->
+
+ <div class="calculator-box"
+ data-aos="fade-up"
+ data-aos-delay="250">
+
+ <form id="budgetCalculatorForm"
+ class="calculator-grid">
+
+ <!-- Destination -->
+
+ <div class="form-group">
+
+ <label>
+
+ <i class="fas fa-location-dot"></i>
+
+ Destination
+
+ </label>
+
+ <input type="text"
+ value="Ujjain"
+ readonly>
+
+ </div>
+
+ <!-- Days -->
+
+ <div class="form-group">
+
+ <label>
+
+ <i class="fas fa-calendar-days"></i>
+
+ Trip Duration
+
+ </label>
+
+ <select id="tripDays">
+
+ <option value="1">1 Day</option>
+ <option value="2">2 Days</option>
+ <option value="3">3 Days</option>
+ <option value="4">4 Days</option>
+ <option value="5">5 Days</option>
+ <option value="7">7 Days</option>
+
+ </select>
+
+ </div>
+
+ <!-- Travelers -->
+
+ <div class="form-group">
+
+ <label>
+
+ <i class="fas fa-users"></i>
+
+ Travelers
+
+ </label>
+
+ <select id="travellers">
+
+ <option value="1">1 Person</option>
+ <option value="2">2 Persons</option>
+ <option value="3">3 Persons</option>
+ <option value="4">4 Persons</option>
+ <option value="5">5+</option>
+
+ </select>
+
+ </div>
+
+ <!-- Hotel -->
+
+ <div class="form-group">
+
+ <label>
+
+ <i class="fas fa-hotel"></i>
+
+ Hotel Category
+
+ </label>
+
+ <select id="hotelType">
+
+ <option value="1000">
+
+ Budget Hotel
+
+ </option>
+
+ <option value="2500">
+
+ 3 Star Hotel
+
+ </option>
+
+ <option value="4500">
+
+ 4 Star Hotel
+
+ </option>
+
+ <option value="7000">
+
+ 5 Star Luxury
+
+ </option>
+
+ </select>
+
+ </div>
+
+ <!-- Taxi -->
+
+ <div class="form-group">
+
+ <label>
+
+ <i class="fas fa-taxi"></i>
+
+ Taxi Option
+
+ </label>
+
+ <select id="taxiType">
+
+ <option value="600">
+
+ Local Taxi
+
+ </option>
+
+ <option value="1200">
+
+ Sedan
+
+ </option>
+
+ <option value="2000">
+
+ SUV
+
+ </option>
+
+ <option value="3500">
+
+ Luxury Cab
+
+ </option>
+
+ </select>
+
+ </div>
+
+ <!-- Darshan -->
+
+ <div class="form-group">
+
+ <label>
+
+ <i class="fas fa-crown"></i>
+
+ Darshan
+
+ </label>
+
+ <select id="Darshan">
+
+ <option value="0">
+
+ Not Required
+
+ </option>
+
+ <option value="250">
+
+ Mahakal Darshan
+
+ </option>
+
+ </select>
+
+ </div>
+
+ <!-- Food -->
+
+ <div class="form-group">
+
+ <label>
+
+ <i class="fas fa-utensils"></i>
+
+ Daily Food Budget
+
+ </label>
+
+ <select id="foodBudget">
+
+ <option value="500">
+
+ Economy
+
+ </option>
+
+ <option value="1000">
+
+ Standard
+
+ </option>
+
+ <option value="1800">
+
+ Premium
+
+ </option>
+
+ </select>
+
+ </div>
+
+ <!-- Shopping -->
+
+ <div class="form-group">
+
+ <label>
+
+ <i class="fas fa-bag-shopping"></i>
+
+ Shopping Budget
+
+ </label>
+
+ <input
+ type="number"
+ id="shoppingBudget"
+ value="2000"
+ min="0">
+
+ </div>
+
+ <!-- Miscellaneous -->
+
+ <div class="form-group">
+
+ <label>
+
+ <i class="fas fa-wallet"></i>
+
+ Miscellaneous
+
+ </label>
+
+ <input
+ type="number"
+ id="miscBudget"
+ value="1000"
+ min="0">
+
+ </div>
+
+ <!-- Notes -->
+
+ <div class="form-group full-width">
+
+ <label>
+
+ <i class="fas fa-pen"></i>
+
+ Extra Requirements
+
+ </label>
+
+ <textarea
+ id="notes"
+ rows="4"
+ placeholder="Family trip, luxury stay, elderly travellers, special requests..."></textarea>
+
+ </div>
+
+ <!-- Button -->
+
+ <div class="full-width calculator-action">
+
+ <button
+ type="submit"
+ class="calculate-btn">
+
+ <i class="fas fa-calculator"></i>
+
+ Calculate Budget
+
+ </button>
+
+ </div>
+
+ </form>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ QUICK STATS
+==========================================================-->
+
+<section class="calculator-stats">
+
+ <div class="container">
+
+ <div class="stats-grid">
+
+ <div class="stat-card"
+ data-aos="zoom-in">
+
+ <i class="fas fa-wallet"></i>
+
+ <h2>
+
+ ₹2K–₹50K+
+
+ </h2>
+
+ <p>
+
+ Budget Range
+
+ </p>
+
+ </div>
+
+ <div class="stat-card"
+ data-aos="zoom-in"
+ data-aos-delay="100">
+
+ <i class="fas fa-hotel"></i>
+
+ <h2>
+
+ 250+
+
+ </h2>
+
+ <p>
+
+ Hotels Covered
+
+ </p>
+
+ </div>
+
+ <div class="stat-card"
+ data-aos="zoom-in"
+ data-aos-delay="200">
+
+ <i class="fas fa-map-location-dot"></i>
+
+ <h2>
+
+ 50+
+
+ </h2>
+
+ <p>
+
+ Attractions
+
+ </p>
+
+ </div>
+
+ <div class="stat-card"
+ data-aos="zoom-in"
+ data-aos-delay="300">
+
+ <i class="fas fa-users"></i>
+
+ <h2>
+
+ 10,000+
+
+ </h2>
+
+ <p>
+
+ Budgets Calculated
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ EXPENSE BREAKDOWN
+==========================================================-->
+
+<section class="expense-breakdown">
+
+ <div class="container">
+
+ <div class="section-header"
+ data-aos="fade-up">
+
+ <span class="section-badge">
+
+ 💰 Expense Analysis
+
+ </span>
+
+ <h2>
+
+ Detailed Trip
+
+ <span>Expense Breakdown</span>
+
+ </h2>
+
+ <p>
+
+ View your estimated expenses for every part of your
+ Ujjain journey. Values update automatically after
+ calculating your trip budget.
+
+ </p>
+
+ </div>
+
+ <div class="expense-grid">
+
+ <div class="expense-card hotel">
+
+ <div class="expense-icon">
+
+ <i class="fas fa-hotel"></i>
+
+ </div>
+
+ <h3>
+
+ Hotel
+
+ </h3>
+
+ <h2 id="hotelExpense">
+
+ ₹0
+
+ </h2>
+
+ <span>
+
+ Accommodation
+
+ </span>
+
+ </div>
+
+ <div class="expense-card food">
+
+ <div class="expense-icon">
+
+ <i class="fas fa-utensils"></i>
+
+ </div>
+
+ <h3>
+
+ Food
+
+ </h3>
+
+ <h2 id="foodExpense">
+
+ ₹0
+
+ </h2>
+
+ <span>
+
+ Meals & Snacks
+
+ </span>
+
+ </div>
+
+ <div class="expense-card taxi">
+
+ <div class="expense-icon">
+
+ <i class="fas fa-taxi"></i>
+
+ </div>
+
+ <h3>
+
+ Transport
+
+ </h3>
+
+ <h2 id="taxiExpense">
+
+ ₹0
+
+ </h2>
+
+ <span>
+
+ Taxi & Local Travel
+
+ </span>
+
+ </div>
+
+ <div class="expense-card darshan">
+
+ <div class="expense-icon">
+
+ <i class="fas fa-crown"></i>
+
+ </div>
+
+ <h3>
+
+ Darshan
+
+ </h3>
+
+ <h2 id="vipExpense">
+
+ ₹0
+
+ </h2>
+
+ <span>
+
+ Temple Entry
+
+ </span>
+
+ </div>
+
+ <div class="expense-card shopping">
+
+ <div class="expense-icon">
+
+ <i class="fas fa-bag-shopping"></i>
+
+ </div>
+
+ <h3>
+
+ Shopping
+
+ </h3>
+
+ <h2 id="shoppingExpense">
+
+ ₹0
+
+ </h2>
+
+ <span>
+
+ Souvenirs
+
+ </span>
+
+ </div>
+
+ <div class="expense-card misc">
+
+ <div class="expense-icon">
+
+ <i class="fas fa-wallet"></i>
+
+ </div>
+
+ <h3>
+
+ Miscellaneous
+
+ </h3>
+
+ <h2 id="miscExpense">
+
+ ₹0
+
+ </h2>
+
+ <span>
+
+ Extra Expenses
+
+ </span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ BUDGET CHART
+==========================================================-->
+
+<section class="budget-chart-section">
+
+ <div class="container">
+
+ <div class="chart-grid">
+
+ <div class="chart-card"
+ data-aos="fade-right">
+
+ <h2>
+
+ Expense Distribution
+
+ </h2>
+
+ <p>
+
+ Visual representation of your complete
+ travel budget.
+
+ </p>
+
+ <canvas id="budgetChart">
+
+ </canvas>
+
+ </div>
+
+ <div class="total-budget-card"
+ data-aos="fade-left">
+
+ <div class="total-header">
+
+ <i class="fas fa-sack-dollar"></i>
+
+ <h2>
+
+ Estimated Budget
+
+ </h2>
+
+ </div>
+
+ <h1 id="grandTotal">
+
+ ₹0
+
+ </h1>
+
+ <span>
+
+ Complete Trip Cost
+
+ </span>
+
+ <hr>
+
+ <div class="budget-progress">
+
+ <label>
+
+ Budget Usage
+
+ </label>
+
+ <div class="progress-bar">
+
+ <div id="budgetProgress"
+ class="progress-fill">
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <button id="downloadBudget"
+ class="download-budget">
+
+ <i class="fas fa-file-pdf"></i>
+
+ Download Report
+
+ </button>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ EXPENSE SUMMARY
+==========================================================-->
+
+<section class="expense-summary">
+
+ <div class="container">
+
+ <div class="section-header">
+
+ <span class="section-badge">
+
+ 📋 Budget Summary
+
+ </span>
+
+ <h2>
+
+ Your Trip Overview
+
+ </h2>
+
+ </div>
+
+ <div class="summary-grid">
+
+ <div class="summary-item">
+
+ <i class="fas fa-calendar-days"></i>
+
+ <h3>
+
+ Duration
+
+ </h3>
+
+ <span id="summaryDays">
+
+ 0 Days
+
+ </span>
+
+ </div>
+
+ <div class="summary-item">
+
+ <i class="fas fa-users"></i>
+
+ <h3>
+
+ Travelers
+
+ </h3>
+
+ <span id="summaryPeople">
+
+ 0
+
+ </span>
+
+ </div>
+
+ <div class="summary-item">
+
+ <i class="fas fa-wallet"></i>
+
+ <h3>
+
+ Cost Per Person
+
+ </h3>
+
+ <span id="perPersonCost">
+
+ ₹0
+
+ </span>
+
+ </div>
+
+ <div class="summary-item">
+
+ <i class="fas fa-money-bill-wave"></i>
+
+ <h3>
+
+ Daily Budget
+
+ </h3>
+
+ <span id="dailyBudget">
+
+ ₹0
+
+ </span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ AI MONEY SAVING TIPS
+==========================================================-->
+
+<section class="saving-tips">
+
+ <div class="container">
+
+ <div class="section-header">
+
+ <span class="section-badge">
+
+ 🤖 AI Suggestions
+
+ </span>
+
+ <h2>
+
+ Smart Money Saving Tips
+
+ </h2>
+
+ </div>
+
+ <div class="tips-grid">
+
+ <div class="tip-card">
+
+ <div class="tip-icon">
+
+ 💡
+
+ </div>
+
+ <h3>
+
+ Book Early
+
+ </h3>
+
+ <p>
+
+ Reserve hotels and Darshan several days
+ in advance to secure better prices.
+
+ </p>
+
+ </div>
+
+ <div class="tip-card">
+
+ <div class="tip-icon">
+
+ 🚖
+
+ </div>
+
+ <h3>
+
+ Shared Taxi
+
+ </h3>
+
+ <p>
+
+ Traveling with family or friends can reduce
+ transportation expenses significantly.
+
+ </p>
+
+ </div>
+
+ <div class="tip-card">
+
+ <div class="tip-icon">
+
+ 🍽
+
+ </div>
+
+ <h3>
+
+ Local Restaurants
+
+ </h3>
+
+ <p>
+
+ Enjoy authentic local food at affordable
+ restaurants instead of expensive tourist spots.
+
+ </p>
+
+ </div>
+
+ <div class="tip-card">
+
+ <div class="tip-icon">
+
+ 🏨
+
+ </div>
+
+ <h3>
+
+ Stay Near Mahakal
+
+ </h3>
+
+ <p>
+
+ Hotels near Mahakaleshwar Temple can reduce
+ daily taxi expenses.
+
+ </p>
+
+ </div>
+
+ <div class="tip-card">
+
+ <div class="tip-icon">
+
+ 🛍
+
+ </div>
+
+ <h3>
+
+ Set Shopping Limit
+
+ </h3>
+
+ <p>
+
+ Allocate a fixed shopping budget before
+ visiting local markets.
+
+ </p>
+
+ </div>
+
+ <div class="tip-card">
+
+ <div class="tip-icon">
+
+ 📅
+
+ </div>
+
+ <h3>
+
+ Avoid Peak Days
+
+ </h3>
+
+ <p>
+
+ Weekdays generally offer lower hotel rates
+ and shorter waiting times.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ BUDGET COMPARISON
+==========================================================-->
+
+<section class="budget-comparison">
+
+ <div class="container">
+
+ <div class="section-header"
+ data-aos="fade-up">
+
+ <span class="section-badge">
+
+ 📊 Compare Budgets
+
+ </span>
+
+ <h2>
+
+ Budget Comparison
+
+ </h2>
+
+ <p>
+
+ Compare Economy, Standard, Premium and Luxury travel
+ plans before finalizing your trip.
+
+ </p>
+
+ </div>
+
+ <div class="comparison-table-wrapper">
+
+ <table class="comparison-table">
+
+ <thead>
+
+ <tr>
+
+ <th>Features</th>
+ <th>Economy</th>
+ <th>Standard</th>
+ <th>Premium</th>
+ <th>Luxury</th>
+
+ </tr>
+
+ </thead>
+
+ <tbody>
+
+ <tr>
+
+ <td>Hotel</td>
+ <td>Budget</td>
+ <td>3★</td>
+ <td>4★</td>
+ <td>5★ Luxury</td>
+
+ </tr>
+
+ <tr>
+
+ <td>Food</td>
+ <td>Local Restaurants</td>
+ <td>Family Restaurants</td>
+ <td>Premium Dining</td>
+ <td>Luxury Dining</td>
+
+ </tr>
+
+ <tr>
+
+ <td>Taxi</td>
+ <td>Auto / Shared</td>
+ <td>Sedan</td>
+ <td>SUV</td>
+ <td>Luxury Cab</td>
+
+ </tr>
+
+ <tr>
+
+ <td>Estimated Cost</td>
+ <td>₹2K–₹5K</td>
+ <td>₹6K–₹15K</td>
+ <td>₹15K–₹30K</td>
+ <td>₹30K+</td>
+
+ </tr>
+
+ </tbody>
+
+ </table>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ PDF EXPORT
+==========================================================-->
+
+<section class="pdf-export">
+
+ <div class="container">
+
+ <div class="pdf-card"
+ data-aos="zoom-in">
+
+ <div class="pdf-icon">
+
+ <i class="fas fa-file-pdf"></i>
+
+ </div>
+
+ <h2>
+
+ Export Budget Report
+
+ </h2>
+
+ <p>
+
+ Download a beautifully designed PDF containing your
+ expense breakdown, itinerary summary, budget chart,
+ travel recommendations and AI suggestions.
+
+ </p>
+
+ <div class="pdf-buttons">
+
+ <button id="downloadPDF"
+ class="primary-btn">
+
+ <i class="fas fa-download"></i>
+
+ Download PDF
+
+ </button>
+
+ <button id="shareBudget"
+ class="secondary-btn">
+
+ <i class="fas fa-share-nodes"></i>
+
+ Share Report
+
+ </button>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ FAQ
+==========================================================-->
+
+<section class="calculator-faq">
+
+ <div class="container">
+
+ <div class="section-header">
+
+ <span class="section-badge">
+
+ ❓ FAQ
+
+ </span>
+
+ <h2>
+
+ Frequently Asked Questions
+
+ </h2>
+
+ </div>
+
+ <div class="faq-container">
+
+ <div class="faq-item">
+
+ <button class="faq-question">
+
+ Is this budget accurate?
+
+ <i class="fas fa-plus"></i>
+
+ </button>
+
+ <div class="faq-answer">
+
+ <p>
+
+ The calculator provides estimated costs based
+ on your selections. Actual prices may vary.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="faq-item">
+
+ <button class="faq-question">
+
+ Can I customize my expenses?
+
+ <i class="fas fa-plus"></i>
+
+ </button>
+
+ <div class="faq-answer">
+
+ <p>
+
+ Yes. You can edit hotel category,
+ food budget, taxi option,
+ shopping and miscellaneous expenses.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="faq-item">
+
+ <button class="faq-question">
+
+ Can I save this report?
+
+ <i class="fas fa-plus"></i>
+
+ </button>
+
+ <div class="faq-answer">
+
+ <p>
+
+ Yes.
+ Download it as a PDF or save it
+ inside your dashboard.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="faq-item">
+
+ <button class="faq-question">
+
+ Does it include Darshan?
+
+ <i class="fas fa-plus"></i>
+
+ </button>
+
+ <div class="faq-answer">
+
+ <p>
+
+ Yes.
+ Darshan charges can be included
+ in the total budget.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ NEWSLETTER
+==========================================================-->
+
+<section class="newsletter-section">
+
+ <div class="container">
+
+ <div class="newsletter-card">
+
+ <div class="newsletter-content">
+
+ <span>
+
+ 📧 Stay Updated
+
+ </span>
+
+ <h2>
+
+ Subscribe For Exclusive Offers
+
+ </h2>
+
+ <p>
+
+ Receive hotel discounts,
+ temple updates,
+ Darshan alerts,
+ travel tips and festival notifications.
+
+ </p>
+
+ </div>
+
+ <form id="newsletterForm"
+ class="newsletter-form">
+
+ <input type="email"
+ placeholder="Enter your email"
+ required>
+
+ <button type="submit">
+
+ Subscribe
+
+ </button>
+
+ </form>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ FINAL CALL TO ACTION
+==========================================================-->
+
+<section class="budget-cta">
+
+ <div class="container">
+
+ <div class="cta-box"
+ data-aos="zoom-in">
+
+ <span>
+
+ 🚀 Ready To Visit Ujjain?
+
+ </span>
+
+ <h2>
+
+ Plan Your Complete Trip Today
+
+ </h2>
+
+ <p>
+
+ Use our AI Trip Planner,
+ discover premium hotels,
+ book Darshan,
+ reserve taxis and restaurants,
+ then calculate your total budget
+ in just a few clicks.
+
+ </p>
+
+ <div class="cta-buttons">
+
+
+ class="primary-btn">
+
+ <i class="fas fa-robot"></i>
+
+ AI Trip Planner
+
+ </a>
+
+ <a href="hotels.html"
+ class="secondary-btn">
+
+ <i class="fas fa-hotel"></i>
+
+ Book Hotels
+
+ </a>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ FOOTER
+==========================================================-->
+
+<footer class="footer">
+
+ <div class="container">
+
+ <div class="footer-grid">
+
+ <!-- Company -->
+
+ <div class="footer-column">
+
+ <a href="index.html" class="footer-logo">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ <span>Ujjain Trip Planner</span>
+
+ </a>
+
+ <p>
+
+ Your trusted travel partner for Mahakaleshwar Darshan,
+ hotels, taxis, restaurants and complete pilgrimage
+ planning in Ujjain.
+
+ </p>
+
+ <div class="footer-social">
+
+ <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+ <a href="#"><i class="fab fa-instagram"></i></a>
+
+ <a href="#"><i class="fab fa-youtube"></i></a>
+
+ <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+ <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+ </div>
+
+ </div>
+
+ <!-- Quick Links -->
+
+ <div class="footer-column">
+
+ <h3>Quick Links</h3>
+
+ <ul>
+
+ <li><a href="index.html">Home</a></li>
+
+ <li><a href="hotels.html">Hotels</a></li>
+
+ <li><a href="temples.html">Temples</a></li>
+
+ <li><a href="darshan.html">Darshan</a></li>
+
+ <li><a href="taxi.html">Taxi</a></li>
+
+ 
+
+ </ul>
+
+ </div>
+
+ <!-- Popular Destinations -->
+
+ <div class="footer-column">
+
+ <h3>Popular Places</h3>
+
+ <ul>
+
+ <li><a href="#">Mahakaleshwar Temple</a></li>
+
+ <li><a href="#">Kal Bhairav Temple</a></li>
+
+ <li><a href="#">Harsiddhi Temple</a></li>
+
+ <li><a href="#">Ram Ghat</a></li>
+
+ <li><a href="#">Mangalnath Temple</a></li>
+
+ <li><a href="#">Sandipani Ashram</a></li>
+
+ </ul>
+
+ </div>
+
+ <!-- Contact -->
+
+ <div class="footer-column">
+
+ <h3>Contact Us</h3>
+
+ <ul class="footer-contact">
+
+ <li>
+
+ <i class="fa-solid fa-location-dot"></i>
+
+ Ujjain, Madhya Pradesh, India
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-phone"></i>
+
+ +91 99999 99999
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-envelope"></i>
+
+ shivamtripplanner@gmail.com
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-clock"></i>
+
+ Open 24 × 7
+
+ </li>
+
+ </ul>
+
+ </div>
+
+ </div>
+
+ <!-- Newsletter -->
+
+ <div class="newsletter">
+
+ <div>
+
+ <h3>Subscribe for Travel Updates</h3>
+
+ <p>
+
+ Get offers, festival updates,
+ Mahakal Darshan news and travel tips.
+
+ </p>
+
+ </div>
+
+ <form>
+
+ <input
+ type="email"
+ placeholder="Enter your email"
+ required>
+
+ <button class="primary-btn">
+
+ Subscribe
+
+ </button>
+
+ </form>
+
+ </div>
+
+ <!-- Google Map -->
+
+ <div class="footer-map">
+
+ <iframe
+
+ src="https://www.google.com/maps?q=Mahakaleshwar+Temple+Ujjain&output=embed"
+
+ loading="lazy"
+
+ allowfullscreen>
+
+ </iframe>
+
+ </div>
+
+ <!-- Bottom -->
+
+ <div class="footer-bottom">
+
+ <p>
+
+ © 2026 Ujjain Trip Planner.
+ All Rights Reserved.
+
+ </p>
+
+ <div>
+
+ <a href="#">Privacy Policy</a>
+
+ <a href="#">Terms & Conditions</a>
+
+ <a href="#">Refund Policy</a>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</footer>
+
+<!--=========================================================
+ BACK TO TOP
+==========================================================-->
+
+<button class="back-to-top"
+ id="backToTop"
+ aria-label="Back To Top">
+
+ <i class="fas fa-arrow-up"></i>
+
+</button>
+
+<!--=========================================================
+ PAGE LOADER
+==========================================================-->
+
+
+
+<!--=========================================================
+ JAVASCRIPT LIBRARIES
+==========================================================-->
+
+<!-- GSAP -->
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+<!-- GSAP ScrollTrigger -->
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+<!-- Swiper -->
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- AOS -->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Chart.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- html2pdf -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<!-- jsPDF -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!--=========================================================
+ PROJECT JAVASCRIPT
+==========================================================-->
+
+<!-- Global Script -->
+
+<script src="js/app.js"></script>
+
+<!-- Calculator Script -->
+
+<script src="js/calculator.js"></script>
+
+<!--=========================================================
+ AOS INIT
+==========================================================-->
+
+<script>
+
+AOS.init({
+
+ duration: 900,
+
+ easing: "ease-in-out",
+
+ once: true,
+
+ offset: 100
+
+});
+
+</script>
+
+ <script src="js/config.js"></script>
+ <script src="js/active-link.js"></script>
+ <script src="js/newsletter.js"></script>
+
+ <script>
+ if ("serviceWorker" in navigator) {
+ window.addEventListener("load", () => {
+ navigator.serviceWorker.register("/sw.js")
+ .then(registration => {
+ console.log("ServiceWorker registration successful with scope: ", registration.scope);
+ })
+ .catch(err => {
+ console.log("ServiceWorker registration failed: ", err);
+ });
+ });
+ }
+ </script>
+</body>
+
+</html>

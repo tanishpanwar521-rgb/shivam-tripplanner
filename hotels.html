@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+ <meta charset="UTF-8">
+
+ <meta name="viewport"
+ content="width=device-width, initial-scale=1.0">
+
+ <title>Hotels in Ujjain | Ujjain Trip Planner</title>
+
+ <meta name="description"
+ content="Find and book hotels near Mahakaleshwar Temple in Ujjain.">
+
+ <!-- Google Fonts -->
+ <link rel="preconnect"
+ href="https://fonts.googleapis.com">
+
+ <link rel="preconnect"
+ href="https://fonts.gstatic.com"
+ crossorigin>
+
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+ rel="stylesheet">
+
+ <!-- Font Awesome -->
+ <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+ <!-- Your CSS -->
+ <link rel="stylesheet"
+ href="css/style.css">
+
+ <link rel="stylesheet"
+ href="css/responsive.css">
+
+ <link rel="stylesheet"
+ href="css/animations.css">
+
+
+ <!-- =====================================================
+ HOTEL PAGE CSS OVERRIDE
+ This guarantees the hotel page layout works
+ ====================================================== -->
+
+ 
+
+ <link rel="manifest" href="manifest.json">
+ <meta name="theme-color" content="#ff9933">
+ <link rel="apple-touch-icon" href="assets/icons/logo.png">
+</head>
+
+
+<body class="hotels-page">
+
+
+<!-- =====================================================
+ HEADER
+====================================================== -->
+
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <header class="header">
+ <nav class="navbar">
+ <a href="index.html" class="logo">
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+ <span>Ujjain Trip Planner</span>
+ </a>
+ <ul class="nav-links">
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ <div class="menu-toggle" id="menuToggle">
+ <i class="fas fa-bars"></i>
+ </div>
+ </nav>
+ </header>
+
+ <aside class="mobile-menu">
+ <div class="mobile-header">
+ <h2>Menu</h2>
+ <i class="fa-solid fa-xmark close-menu"></i>
+ </div>
+ <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <div class="mobile-buttons">
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ </div>
+ </aside>
+
+ <div class="overlay"></div>
+
+
+<!-- =====================================================
+ HERO
+====================================================== -->
+
+<section class="hotel-hero">
+
+ 
+ <!-- Background Video -->
+ <!-- RESPONSIVE HERO VIDEO -->
+ <video class="hero-video" autoplay muted loop playsinline id="hero-video-element">
+ <source id="hero-video-source" src="" type="video/mp4">
+ </video>
+ <script>
+ (function() {
+ var videoSrc = window.innerWidth <= 768 
+ ? "assets/videos/shotbyanurag_-20260829-0001.mp4" 
+ : "assets/videos/harshfilm.10-20260810-0001.mp4";
+ document.getElementById("hero-video-source").src = videoSrc;
+ var videoElement = document.getElementById("hero-video-element");
+ videoElement.load();
+ })();
+ </script>
+ <!-- Overlay -->
+ <div class="hero-overlay"></div>
+<div class="container">
+
+ <div class="breadcrumb">
+
+ <a href="index.html">
+ <i class="fas fa-home"></i>
+ Home
+ </a>
+
+ <span>/</span>
+
+ <span>
+ Hotels
+ </span>
+
+ </div>
+
+
+ <div class="hero-content">
+
+ <span class="hero-badge">
+
+ <i class="fas fa-star"></i>
+
+ Premium Hotel Booking
+
+ </span>
+
+
+ <h1>
+
+ Find Your Perfect Stay in
+ <span>Ujjain</span>
+
+ </h1>
+
+
+ <p>
+
+ Explore luxury hotels, resorts,
+ budget stays and family accommodations
+ near Mahakaleshwar Temple.
+
+ </p>
+
+ </div>
+
+
+ <!-- SEARCH -->
+
+ <div class="hotel-search-box">
+
+ <form id="hotelSearchForm">
+
+ <div class="search-grid">
+
+
+ <div class="search-item">
+
+ <label>
+
+ <i class="fas fa-hotel"></i>
+
+ Hotel / Area
+
+ </label>
+
+ <input
+ type="text"
+ id="hotelSearch"
+ placeholder="Search hotel or area">
+
+ </div>
+
+
+ <div class="search-item">
+
+ <label>
+ <i class="fas fa-calendar-check"></i>
+ Check-In
+ </label>
+
+ <input type="date"
+ id="checkIn">
+
+ </div>
+
+
+ <div class="search-item">
+
+ <label>
+ <i class="fas fa-calendar-times"></i>
+ Check-Out
+ </label>
+
+ <input type="date"
+ id="checkOut">
+
+ </div>
+
+
+ <div class="search-item">
+
+ <label>
+ <i class="fas fa-user"></i>
+ Guests
+ </label>
+
+ <select id="guestCount">
+
+ <option value="1">
+ 1 Adult
+ </option>
+
+ <option value="2"
+ selected>
+ 2 Adults
+ </option>
+
+ <option value="3">
+ 3 Adults
+ </option>
+
+ <option value="4">
+ 4 Adults
+ </option>
+
+ <option value="5">
+ Family
+ </option>
+
+ </select>
+
+ </div>
+
+
+ <div class="search-item">
+
+ <label>
+ <i class="fas fa-bed"></i>
+ Rooms
+ </label>
+
+ <select id="roomCount">
+
+ <option value="1"
+ selected>
+ 1 Room
+ </option>
+
+ <option value="2">
+ 2 Rooms
+ </option>
+
+ <option value="3">
+ 3 Rooms
+ </option>
+
+ <option value="4">
+ 4 Rooms
+ </option>
+
+ </select>
+
+ </div>
+
+
+ <div class="search-btn-box">
+
+ <button
+ type="submit"
+ class="search-btn">
+
+ <i class="fas fa-search"></i>
+
+ Search
+
+ </button>
+
+ </div>
+
+ </div>
+
+ </form>
+
+ </div>
+
+
+ <!-- STATS -->
+
+ <div class="hero-stats">
+
+ <div class="stat-card">
+
+ <h2>150+</h2>
+
+ <p>Hotels</p>
+
+ </div>
+
+
+ <div class="stat-card">
+
+ <h2>4.8★</h2>
+
+ <p>Average Rating</p>
+
+ </div>
+
+
+ <div class="stat-card">
+
+ <h2>15K+</h2>
+
+ <p>Happy Travelers</p>
+
+ </div>
+
+
+ <div class="stat-card">
+
+ <h2>24×7</h2>
+
+ <p>Support</p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+
+<!-- =====================================================
+ HOTEL LISTING
+====================================================== -->
+
+<section class="hotel-listing-section">
+
+ <div class="container">
+
+ <div class="hotel-layout">
+
+
+ <!-- FILTER -->
+
+ 
+
+
+ <!-- RESULTS -->
+
+ <div
+ class="hotel-results hotel-grid"
+ id="hotelContainer">
+
+
+ <!-- SORT -->
+
+ 
+
+
+ <div class="sort-options">
+
+ <label>
+ Sort By
+ </label>
+
+
+ <select id="sortHotels">
+
+ <option value="recommended">
+ Recommended
+ </option>
+
+ <option value="price-low">
+ Price: Low to High
+ </option>
+
+ <option value="price-high">
+ Price: High to Low
+ </option>
+
+ <option value="rating">
+ Highest Rated
+ </option>
+
+ <option value="distance">
+ Nearest Temple
+ </option>
+
+ </select>
+
+ </div>
+
+ </div>
+
+
+ <!-- ACTIVE FILTERS -->
+
+ <div
+ class="active-filters"
+ id="activeFilters">
+ </div>
+
+
+ <!--
+ HOTEL CARDS ARE GENERATED
+ BY hotel.js
+ -->
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+
+<!-- =====================================================
+ JAVASCRIPT
+====================================================== -->
+
+<script src="js/app.js"></script>
+<script src="js/main.js"></script>
+
+<script src="js/slider.js"></script>
+
+<script src="js/maps.js"></script>
+
+<script src="js/animation.js"></script>
+
+
+<!-- IMPORTANT:
+ This file MUST be named hotel.js
+ and located inside js folder.
+-->
+
+<script src="js/hotel.js"></script>
+
+
+ <script src="js/config.js"></script>
+ <script src="js/active-link.js"></script>
+<footer class="footer">
+
+ <div class="container">
+
+ <div class="footer-grid">
+
+ <!-- Company -->
+
+ <div class="footer-column">
+
+ <a href="index.html" class="footer-logo">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ <span>Ujjain Trip Planner</span>
+
+ </a>
+
+ <p>
+
+ Your trusted travel partner for Mahakaleshwar Darshan,
+ hotels, taxis, restaurants and complete pilgrimage
+ planning in Ujjain.
+
+ </p>
+
+ <div class="footer-social">
+
+ <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+ <a href="#"><i class="fab fa-instagram"></i></a>
+
+ <a href="#"><i class="fab fa-youtube"></i></a>
+
+ <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+ <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+ </div>
+
+ </div>
+
+ <!-- Quick Links -->
+
+ <div class="footer-column">
+
+ <h3>Quick Links</h3>
+
+ <ul>
+
+ <li><a href="index.html">Home</a></li>
+
+ <li><a href="hotels.html">Hotels</a></li>
+
+ <li><a href="temples.html">Temples</a></li>
+
+ <li><a href="darshan.html">Darshan</a></li>
+
+ <li><a href="taxi.html">Taxi</a></li>
+
+ 
+
+ </ul>
+
+ </div>
+
+ <!-- Popular Destinations -->
+
+ <div class="footer-column">
+
+ <h3>Popular Places</h3>
+
+ <ul>
+
+ <li><a href="#">Mahakaleshwar Temple</a></li>
+
+ <li><a href="#">Kal Bhairav Temple</a></li>
+
+ <li><a href="#">Harsiddhi Temple</a></li>
+
+ <li><a href="#">Ram Ghat</a></li>
+
+ <li><a href="#">Mangalnath Temple</a></li>
+
+ <li><a href="#">Sandipani Ashram</a></li>
+
+ </ul>
+
+ </div>
+
+ <!-- Contact -->
+
+ <div class="footer-column">
+
+ <h3>Contact Us</h3>
+
+ <ul class="footer-contact">
+
+ <li>
+
+ <i class="fa-solid fa-location-dot"></i>
+
+ Ujjain, Madhya Pradesh, India
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-phone"></i>
+
+ +91 99999 99999
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-envelope"></i>
+
+ shivamtripplanner@gmail.com
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-clock"></i>
+
+ Open 24 × 7
+
+ </li>
+
+ </ul>
+
+ </div>
+
+ </div>
+
+ <!-- Newsletter -->
+
+ <div class="newsletter">
+
+ <div>
+
+ <h3>Subscribe for Travel Updates</h3>
+
+ <p>
+
+ Get offers, festival updates,
+ Mahakal Darshan news and travel tips.
+
+ </p>
+
+ </div>
+
+ <form>
+
+ <input
+ type="email"
+ placeholder="Enter your email"
+ required>
+
+ <button class="primary-btn">
+
+ Subscribe
+
+ </button>
+
+ </form>
+
+ </div>
+
+ <!-- Google Map -->
+
+ <div class="footer-map">
+
+ <iframe
+
+ src="https://www.google.com/maps?q=Mahakaleshwar+Temple+Ujjain&output=embed"
+
+ loading="lazy"
+
+ allowfullscreen>
+
+ </iframe>
+
+ </div>
+
+ <!-- Bottom -->
+
+ <div class="footer-bottom">
+
+ <p>
+
+ © 2026 Ujjain Trip Planner.
+ All Rights Reserved.
+
+ </p>
+
+ <div>
+
+ <a href="#">Privacy Policy</a>
+
+ <a href="#">Terms & Conditions</a>
+
+ <a href="#">Refund Policy</a>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</footer>
+ <script src="js/newsletter.js"></script>
+
+ <script>
+ if ("serviceWorker" in navigator) {
+ window.addEventListener("load", () => {
+ navigator.serviceWorker.register("/sw.js")
+ .then(registration => {
+ console.log("ServiceWorker registration successful with scope: ", registration.scope);
+ })
+ .catch(err => {
+ console.log("ServiceWorker registration failed: ", err);
+ });
+ });
+ }
+ </script>
+</body>
+
+</html>

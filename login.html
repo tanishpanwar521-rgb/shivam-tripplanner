@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+ <!--=========================================================
+ BASIC META TAGS
+ ==========================================================-->
+
+ <meta charset="UTF-8">
+
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+ <meta name="viewport"
+ content="width=device-width, initial-scale=1.0">
+
+ <meta name="description"
+ content="Secure Login - Ujjain Trip Planner | Login with Email, Google or Mobile OTP to book Hotels, Darshan, Taxi, Restaurants and manage your trips.">
+
+ <meta name="keywords"
+ content="Ujjain Trip Planner, Login, Google Login, OTP Login, Hotel Booking, Darshan">
+
+ <meta name="author"
+ content="Ujjain Trip Planner">
+
+ <meta name="theme-color"
+ content="#FF9800">
+
+ <!--=========================================================
+ PAGE TITLE
+ ==========================================================-->
+
+ <title>
+
+ Login | Ujjain Trip Planner
+
+ </title>
+
+ <!--=========================================================
+ FAVICON
+ ==========================================================-->
+
+ <link rel="icon"
+ type="image/png"
+ href="assets/images/temples/mahakaleshwar.jpeg">
+
+ <!--=========================================================
+ GOOGLE FONTS
+ ==========================================================-->
+
+ <link rel="preconnect"
+ href="https://fonts.googleapis.com">
+
+ <link rel="preconnect"
+ href="https://fonts.gstatic.com"
+ crossorigin>
+
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+ rel="stylesheet">
+
+ <!--=========================================================
+ FONT AWESOME
+ ==========================================================-->
+
+ <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+ <!--=========================================================
+ AOS CSS
+ ==========================================================-->
+
+ <link rel="stylesheet"
+ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+ <!--=========================================================
+ SWIPER CSS
+ ==========================================================-->
+
+ <link rel="stylesheet"
+ href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+ <!--=========================================================
+ MAIN CSS
+ ==========================================================-->
+
+ <link rel="stylesheet"
+ href="css/style.css">
+
+ <link rel="stylesheet"
+ href="css/responsive.css">
+
+ <link rel="stylesheet"
+ href="css/animations.css">
+
+ <!-- Authentication Page CSS -->
+
+ <link rel="stylesheet"
+ href="css/auth.css">
+
+ <link rel="manifest" href="manifest.json">
+ <meta name="theme-color" content="#ff9933">
+ <link rel="apple-touch-icon" href="assets/icons/logo.png">
+</head>
+
+<body class="login-page">
+
+<!--=========================================================
+ PAGE LOADER
+==========================================================-->
+
+
+
+<!--=========================================================
+ BACKGROUND ELEMENTS
+==========================================================-->
+
+<div class="login-background">
+
+ <video autoplay muted loop playsinline class="background-video" id="login-video-element">
+ <source id="login-video-source" src="" type="video/mp4">
+ </video>
+ <script>
+ (function() {
+ var videoSrc = window.innerWidth <= 768 
+ ? "assets/videos/shotbyanurag_-20260829-0001.mp4" 
+ : "assets/videos/harshfilm.10-20260810-0001.mp4";
+ document.getElementById("login-video-source").src = videoSrc;
+ var videoElement = document.getElementById("login-video-element");
+ videoElement.load();
+ })();
+ </script>
+
+ <div class="background-overlay"></div>
+
+ <div class="floating-shapes">
+
+ <span></span>
+ <span></span>
+ <span></span>
+ <span></span>
+ <span></span>
+
+ </div>
+
+</div>
+
+<!--=========================================================
+ LOGIN WRAPPER START
+==========================================================-->
+
+<div class="login-wrapper">
+
+ <!--=========================================================
+ LOGIN CONTAINER
+==========================================================-->
+
+<section class="login-section">
+
+ <div class="container">
+
+ <div class="login-container">
+
+ <!--======================================
+ LEFT BRANDING PANEL
+ =======================================-->
+
+ <div class="login-left"
+ data-aos="fade-right">
+
+ <div class="brand-content">
+
+ <span class="brand-badge">
+
+ <i class="fas fa-crown"></i>
+
+ Premium Travel Platform
+
+ </span>
+
+ <h1>
+
+ Welcome To
+
+ <span>Ujjain Trip Planner</span>
+
+ </h1>
+
+ <p>
+
+ Login to access your personalized dashboard,
+ hotel bookings, Darshan reservations,
+ taxi bookings, AI Trip Planner,
+ restaurant reservations and much more.
+
+ </p>
+
+ </div>
+
+ <!--======================================
+ FEATURE LIST
+ =======================================-->
+
+ <div class="login-features">
+
+ <div class="feature-item">
+
+ <div class="feature-icon">
+
+ <i class="fas fa-hotel"></i>
+
+ </div>
+
+ <div>
+
+ <h3>
+
+ Premium Hotels
+
+ </h3>
+
+ <p>
+
+ Book verified hotels near Mahakaleshwar Temple.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="feature-item">
+
+ <div class="feature-icon">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ </div>
+
+ <div>
+
+ <h3>
+
+ Darshan
+
+ </h3>
+
+ <p>
+
+ Fast and secure Mahakal Darshan booking.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="feature-item">
+
+ <div class="feature-icon">
+
+ <i class="fas fa-taxi"></i>
+
+ </div>
+
+ <div>
+
+ <h3>
+
+ Taxi Booking
+
+ </h3>
+
+ <p>
+
+ Airport pickup, temple tours and local taxis.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="feature-item">
+
+ <div class="feature-icon">
+
+ <i class="fas fa-robot"></i>
+
+ </div>
+
+ <div>
+
+ <h3>
+
+ AI Trip Planner
+
+ </h3>
+
+ <p>
+
+ Personalized itinerary based on your budget.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <!--======================================
+ STATS
+ =======================================-->
+
+ <div class="login-stats">
+
+ <div class="stat-box">
+
+ <h2>
+
+ 50K+
+
+ </h2>
+
+ <p>
+
+ Happy Travellers
+
+ </p>
+
+ </div>
+
+ <div class="stat-box">
+
+ <h2>
+
+ 200+
+
+ </h2>
+
+ <p>
+
+ Partner Hotels
+
+ </p>
+
+ </div>
+
+ <div class="stat-box">
+
+ <h2>
+
+ 4.9★
+
+ </h2>
+
+ <p>
+
+ Average Rating
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <!--======================================
+ RIGHT LOGIN PANEL
+ =======================================-->
+
+ <div class="login-right"
+ data-aos="fade-left">
+
+ <div class="login-card">
+
+ <div class="login-header">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Ujjain Trip Planner">
+
+ <h2>
+
+ Secure Login
+
+ </h2>
+
+ <p>
+
+ Continue your spiritual journey with
+ secure authentication.
+
+ </p>
+
+ </div>
+
+ <!-- Login Form Starts Here -->
+
+ <div class="login-form-wrapper">
+
+ <!--=========================================================
+ LOGIN FORM
+==========================================================-->
+
+<form id="loginForm"
+ class="login-form"
+ autocomplete="on">
+
+ <!--==============================
+ EMAIL
+ ==============================-->
+
+ <div class="form-group">
+
+ <label for="email">
+
+ <i class="fas fa-envelope"></i>
+
+ Email Address
+
+ </label>
+
+ <div class="input-group">
+
+ <input type="email"
+ id="email"
+ name="email"
+ placeholder="Enter your email"
+ required>
+
+ <i class="fas fa-at input-icon"></i>
+
+ </div>
+
+ </div>
+
+ <!--==============================
+ PASSWORD
+ ==============================-->
+
+ <div class="form-group">
+
+ <label for="password">
+
+ <i class="fas fa-lock"></i>
+
+ Password
+
+ </label>
+
+ <div class="input-group password-group">
+
+ <input type="password"
+ id="password"
+ name="password"
+ placeholder="Enter your password"
+ required>
+
+ <button type="button"
+ id="togglePassword"
+ class="password-toggle">
+
+ <i class="fas fa-eye"></i>
+
+ </button>
+
+ </div>
+
+ </div>
+
+ <!--==============================
+ REMEMBER & FORGOT
+ ==============================-->
+
+ <div class="login-options">
+
+ <label class="remember-me">
+
+ <input type="checkbox"
+ id="rememberMe">
+
+ <span>
+
+ Remember Me
+
+ </span>
+
+ </label>
+
+ <a href="forgot-password.html"
+ class="forgot-password">
+
+ Forgot Password?
+
+ </a>
+
+ </div>
+
+ <!--==============================
+ LOGIN BUTTON
+ ==============================-->
+
+ <button type="submit"
+ class="login-btn">
+
+ <i class="fas fa-right-to-bracket"></i>
+
+ Login Securely
+
+ </button>
+
+</form>
+
+<!--=========================================================
+ DIVIDER
+==========================================================-->
+
+<div class="divider">
+
+ <span>
+
+ OR CONTINUE WITH
+
+ </span>
+
+</div>
+
+<!--=========================================================
+ GOOGLE LOGIN
+==========================================================-->
+
+<button class="google-login-btn"
+ id="googleLogin">
+
+ <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"
+ alt="Google">
+
+ Continue with Google
+
+</button>
+
+<!--=========================================================
+ MOBILE OTP
+==========================================================-->
+
+<div class="otp-login-section">
+
+ <h4>
+
+ Login Using Mobile OTP
+
+ </h4>
+
+ <form id="otpLoginForm">
+
+ <div class="input-group">
+
+ <span class="country-code">
+
+ +91
+
+ </span>
+
+ <input type="tel"
+ id="mobileNumber"
+ maxlength="10"
+ placeholder="Enter Mobile Number">
+
+ </div>
+
+ <button type="button"
+ id="sendOTP"
+ class="otp-btn">
+
+ <i class="fas fa-mobile-screen-button"></i>
+
+ Send OTP
+
+ </button>
+
+ </form>
+
+</div>
+
+<!--=========================================================
+ SECURITY NOTE
+==========================================================-->
+
+<div class="security-box">
+
+ <i class="fas fa-shield-halved"></i>
+
+ <p>
+
+ Your account is protected with
+ encrypted authentication and secure login technology.
+
+ </p>
+
+</div>
+
+<!--=========================================================
+ CREATE ACCOUNT
+==========================================================-->
+
+<div class="signup-link">
+
+ <p>
+
+ Don't have an account?
+
+ <a href="register.html">
+
+ Create Account
+
+ </a>
+
+ </p>
+
+</div>
+
+<!--=========================================================
+ TERMS
+==========================================================-->
+
+<div class="terms-note">
+
+ By continuing, you agree to our
+
+ <a href="#">
+
+ Terms of Service
+
+ </a>
+
+ &
+
+ <a href="#">
+
+ Privacy Policy
+
+ </a>
+
+</div>
+
+ </div>
+ <!-- End Login Form Wrapper -->
+
+ </div>
+ <!-- End Login Card -->
+
+ </div>
+ <!-- End Right Panel -->
+
+ </div>
+ <!-- End Login Container -->
+
+</section>
+
+<!--=========================================================
+ PREMIUM BENEFITS SECTION
+==========================================================-->
+
+<section class="login-benefits">
+
+ <div class="container">
+
+ <div class="section-title"
+ data-aos="fade-up">
+
+ <span>
+
+ WHY CREATE AN ACCOUNT?
+
+ </span>
+
+ <h2>
+
+ Unlock Premium Travel
+ <span>Benefits</span>
+
+ </h2>
+
+ <p>
+
+ Enjoy a seamless travel experience with exclusive
+ member-only features designed for pilgrims and tourists
+ visiting the holy city of Ujjain.
+
+ </p>
+
+ </div>
+
+ <div class="benefits-grid">
+
+ <!-- Benefit -->
+
+ <div class="benefit-card"
+ data-aos="fade-up"
+ data-aos-delay="100">
+
+ <div class="benefit-icon">
+
+ <i class="fas fa-hotel"></i>
+
+ </div>
+
+ <h3>
+
+ Faster Hotel Booking
+
+ </h3>
+
+ <p>
+
+ Save your traveller details and complete hotel
+ reservations in just one click.
+
+ </p>
+
+ </div>
+
+ <!-- Benefit -->
+
+ <div class="benefit-card"
+ data-aos="fade-up"
+ data-aos-delay="200">
+
+ <div class="benefit-icon">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ </div>
+
+ <h3>
+
+ Darshan Access
+
+ </h3>
+
+ <p>
+
+ Securely manage Mahakal Darshan bookings
+ and receive instant booking confirmations.
+
+ </p>
+
+ </div>
+
+ <!-- Benefit -->
+
+ <div class="benefit-card"
+ data-aos="fade-up"
+ data-aos-delay="300">
+
+ <div class="benefit-icon">
+
+ <i class="fas fa-route"></i>
+
+ </div>
+
+ <h3>
+
+ AI Trip Planning
+
+ </h3>
+
+ <p>
+
+ Generate personalized itineraries according
+ to your budget and available time.
+
+ </p>
+
+ </div>
+
+ <!-- Benefit -->
+
+ <div class="benefit-card"
+ data-aos="fade-up"
+ data-aos-delay="400">
+
+ <div class="benefit-icon">
+
+ <i class="fas fa-wallet"></i>
+
+ </div>
+
+ <h3>
+
+ Budget Tracking
+
+ </h3>
+
+ <p>
+
+ Monitor your trip expenses with our smart
+ budget calculator and downloadable reports.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ TESTIMONIALS
+==========================================================-->
+
+<section class="login-testimonials">
+
+ <div class="container">
+
+ <div class="section-title"
+ data-aos="fade-up">
+
+ <span>
+
+ HAPPY TRAVELLERS
+
+ </span>
+
+ <h2>
+
+ Loved by Thousands of
+ <span>Pilgrims</span>
+
+ </h2>
+
+ </div>
+
+ <div class="swiper testimonialSwiper">
+
+ <div class="swiper-wrapper">
+
+ <!-- Testimonial -->
+
+ <div class="swiper-slide">
+
+ <div class="testimonial-card">
+
+ <div class="stars">
+
+ ★★★★★
+
+ </div>
+
+ <p>
+
+ Booking Mahakal Darshan and our hotel
+ together saved us a lot of time. The entire
+ experience was smooth.
+
+ </p>
+
+ <div class="user">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="User">
+
+ <div>
+
+ <h4>
+
+ Rahul Sharma
+
+ </h4>
+
+ <span>
+
+ Delhi
+
+ </span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <!-- Testimonial -->
+
+ <div class="swiper-slide">
+
+ <div class="testimonial-card">
+
+ <div class="stars">
+
+ ★★★★★
+
+ </div>
+
+ <p>
+
+ The AI Trip Planner suggested a perfect
+ one-day itinerary. Everything was well
+ organized and easy to follow.
+
+ </p>
+
+ <div class="user">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="User">
+
+ <div>
+
+ <h4>
+
+ Priya Patel
+
+ </h4>
+
+ <span>
+
+ Ahmedabad
+
+ </span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <!-- Testimonial -->
+
+ <div class="swiper-slide">
+
+ <div class="testimonial-card">
+
+ <div class="stars">
+
+ ★★★★★
+
+ </div>
+
+ <p>
+
+ Taxi booking, restaurant reservations and
+ budget planning were all available in one
+ place. Highly recommended.
+
+ </p>
+
+ <div class="user">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="User">
+
+ <div>
+
+ <h4>
+
+ Amit Verma
+
+ </h4>
+
+ <span>
+
+ Mumbai
+
+ </span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <div class="swiper-pagination"></div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ SECURITY FEATURES
+==========================================================-->
+
+<section class="security-features">
+
+ <div class="container">
+
+ <div class="section-title"
+ data-aos="fade-up">
+
+ <span>
+
+ YOUR SECURITY
+
+ </span>
+
+ <h2>
+
+ Safe & Secure
+ <span>Authentication</span>
+
+ </h2>
+
+ </div>
+
+ <div class="security-grid">
+
+ <div class="security-card">
+
+ <i class="fas fa-lock"></i>
+
+ <h3>
+
+ End-to-End Encryption
+
+ </h3>
+
+ <p>
+
+ Your login credentials and personal information
+ remain encrypted and protected.
+
+ </p>
+
+ </div>
+
+ <div class="security-card">
+
+ <i class="fas fa-mobile-alt"></i>
+
+ <h3>
+
+ OTP Verification
+
+ </h3>
+
+ <p>
+
+ Secure mobile verification provides an extra
+ layer of account protection.
+
+ </p>
+
+ </div>
+
+ <div class="security-card">
+
+ <i class="fas fa-user-shield"></i>
+
+ <h3>
+
+ Secure Authentication
+
+ </h3>
+
+ <p>
+
+ Modern authentication practices help safeguard
+ your account against unauthorized access.
+
+ </p>
+
+ </div>
+
+ <div class="security-card">
+
+ <i class="fas fa-cloud"></i>
+
+ <h3>
+
+ Cloud Backup
+
+ </h3>
+
+ <p>
+
+ Your bookings, invoices and travel history
+ stay securely synchronized.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ TRUSTED PARTNERS
+==========================================================-->
+
+<section class="trusted-partners">
+
+ <div class="container">
+
+ <div class="section-title">
+
+ <span>
+
+ OUR PARTNERS
+
+ </span>
+
+ <h2>
+
+ Trusted by Leading
+ Travel Brands
+
+ </h2>
+
+ </div>
+
+ <div class="partners-grid">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Partner">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Partner">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Partner">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Partner">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Partner">
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ LUXURY FOOTER
+==========================================================-->
+
+<footer class="footer">
+
+ <div class="container">
+
+ <div class="footer-grid">
+
+ <!-- Company -->
+
+ <div class="footer-column">
+
+ <a href="index.html" class="footer-logo">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ <span>Ujjain Trip Planner</span>
+
+ </a>
+
+ <p>
+
+ Your trusted travel partner for Mahakaleshwar Darshan,
+ hotels, taxis, restaurants and complete pilgrimage
+ planning in Ujjain.
+
+ </p>
+
+ <div class="footer-social">
+
+ <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+ <a href="#"><i class="fab fa-instagram"></i></a>
+
+ <a href="#"><i class="fab fa-youtube"></i></a>
+
+ <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+ <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+ </div>
+
+ </div>
+
+ <!-- Quick Links -->
+
+ <div class="footer-column">
+
+ <h3>Quick Links</h3>
+
+ <ul>
+
+ <li><a href="index.html">Home</a></li>
+
+ <li><a href="hotels.html">Hotels</a></li>
+
+ <li><a href="temples.html">Temples</a></li>
+
+ <li><a href="darshan.html">Darshan</a></li>
+
+ <li><a href="taxi.html">Taxi</a></li>
+
+ 
+
+ </ul>
+
+ </div>
+
+ <!-- Popular Destinations -->
+
+ <div class="footer-column">
+
+ <h3>Popular Places</h3>
+
+ <ul>
+
+ <li><a href="#">Mahakaleshwar Temple</a></li>
+
+ <li><a href="#">Kal Bhairav Temple</a></li>
+
+ <li><a href="#">Harsiddhi Temple</a></li>
+
+ <li><a href="#">Ram Ghat</a></li>
+
+ <li><a href="#">Mangalnath Temple</a></li>
+
+ <li><a href="#">Sandipani Ashram</a></li>
+
+ </ul>
+
+ </div>
+
+ <!-- Contact -->
+
+ <div class="footer-column">
+
+ <h3>Contact Us</h3>
+
+ <ul class="footer-contact">
+
+ <li>
+
+ <i class="fa-solid fa-location-dot"></i>
+
+ Ujjain, Madhya Pradesh, India
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-phone"></i>
+
+ +91 99999 99999
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-envelope"></i>
+
+ shivamtripplanner@gmail.com
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-clock"></i>
+
+ Open 24 × 7
+
+ </li>
+
+ </ul>
+
+ </div>
+
+ </div>
+
+ <!-- Newsletter -->
+
+ <div class="newsletter">
+
+ <div>
+
+ <h3>Subscribe for Travel Updates</h3>
+
+ <p>
+
+ Get offers, festival updates,
+ Mahakal Darshan news and travel tips.
+
+ </p>
+
+ </div>
+
+ <form>
+
+ <input
+ type="email"
+ placeholder="Enter your email"
+ required>
+
+ <button class="primary-btn">
+
+ Subscribe
+
+ </button>
+
+ </form>
+
+ </div>
+
+ <!-- Google Map -->
+
+ <div class="footer-map">
+
+ <iframe
+
+ src="https://www.google.com/maps?q=Mahakaleshwar+Temple+Ujjain&output=embed"
+
+ loading="lazy"
+
+ allowfullscreen>
+
+ </iframe>
+
+ </div>
+
+ <!-- Bottom -->
+
+ <div class="footer-bottom">
+
+ <p>
+
+ © 2026 Ujjain Trip Planner.
+ All Rights Reserved.
+
+ </p>
+
+ <div>
+
+ <a href="#">Privacy Policy</a>
+
+ <a href="#">Terms & Conditions</a>
+
+ <a href="#">Refund Policy</a>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</footer>
+
+<!--=========================================================
+ BACK TO TOP
+==========================================================-->
+
+<button id="backToTop"
+ class="back-to-top">
+
+ <i class="fas fa-arrow-up"></i>
+
+</button>
+
+<!--=========================================================
+ JAVASCRIPT LIBRARIES
+==========================================================-->
+
+<!-- GSAP -->
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+<!-- GSAP ScrollTrigger -->
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+<!-- Swiper -->
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- AOS -->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!--=========================================================
+ PROJECT JAVASCRIPT
+==========================================================-->
+
+<!-- Main JS -->
+
+<script src="js/app.js"></script>
+
+<!-- Authentication JS -->
+
+<script src="js/auth.js"></script>
+
+<!--=========================================================
+ SWIPER INIT
+==========================================================-->
+
+<script>
+
+const testimonialSwiper = new Swiper(".testimonialSwiper", {
+
+ loop: true,
+
+ speed: 800,
+
+ spaceBetween: 30,
+
+ autoplay: {
+
+ delay: 3500,
+
+ disableOnInteraction: false
+
+ },
+
+ pagination: {
+
+ el: ".swiper-pagination",
+
+ clickable: true
+
+ },
+
+ breakpoints: {
+
+ 0: {
+
+ slidesPerView: 1
+
+ },
+
+ 768: {
+
+ slidesPerView: 2
+
+ },
+
+ 1200: {
+
+ slidesPerView: 3
+
+ }
+
+ }
+
+});
+
+</script>
+
+<!--=========================================================
+ AOS INITIALIZATION
+==========================================================-->
+
+<script>
+
+AOS.init({
+
+ duration: 900,
+
+ easing: "ease-in-out",
+
+ once: true,
+
+ offset: 80
+
+});
+
+</script>
+
+<!--=========================================================
+ END LOGIN WRAPPER
+==========================================================-->
+
+</div>
+
+ <script src="js/config.js"></script>
+ <script src="js/active-link.js"></script>
+ <script src="js/newsletter.js"></script>
+
+ <script>
+ if ("serviceWorker" in navigator) {
+ window.addEventListener("load", () => {
+ navigator.serviceWorker.register("/sw.js")
+ .then(registration => {
+ console.log("ServiceWorker registration successful with scope: ", registration.scope);
+ })
+ .catch(err => {
+ console.log("ServiceWorker registration failed: ", err);
+ });
+ });
+ }
+ </script>
+</body>
+
+</html>
+

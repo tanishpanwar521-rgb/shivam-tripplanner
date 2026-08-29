@@ -1,0 +1,3182 @@
+/*=========================================================
+    UJJAIN TRIP PLANNER
+    RESPONSIVE.CSS
+
+    PART 1A
+    Large Desktop (1600px, 1440px & 1400px)
+
+=========================================================*/
+
+/*=========================================================
+    1600px and Below
+=========================================================*/
+
+@media (max-width:1600px){
+
+    .container{
+        max-width:1400px;
+        padding:0 40px;
+    }
+
+    .hero-content h1{
+        font-size:4rem;
+    }
+
+    .hero-image img{
+        max-width:650px;
+    }
+
+}
+
+/*=========================================================
+    1440px and Below
+=========================================================*/
+
+@media (max-width:1440px){
+
+    .container{
+        max-width:1280px;
+    }
+
+    section{
+        padding:100px 0;
+    }
+
+    .hero{
+        min-height:90vh;
+    }
+
+    .hero-content h1{
+        font-size:3.8rem;
+    }
+
+    .hero-content p{
+        max-width:580px;
+    }
+
+    .hotel-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .why-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .testimonial-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+}
+
+/*=========================================================
+    1400px and Below
+=========================================================*/
+
+@media (max-width:1400px){
+
+    .container{
+        max-width:1200px;
+        padding:0 32px;
+    }
+
+    .header{
+        padding:18px 0;
+    }
+
+    .navbar{
+        gap:25px;
+    }
+
+    .nav-links{
+        gap:24px;
+    }
+
+    .hero{
+        min-height:85vh;
+    }
+
+    .hero-content{
+        max-width:620px;
+    }
+
+    .hero-content h1{
+        font-size:3.5rem;
+        line-height:1.15;
+    }
+
+    .hero-content p{
+        font-size:1.05rem;
+    }
+
+    .hero-buttons{
+        gap:18px;
+    }
+
+    .search-card{
+        padding:28px;
+    }
+
+    .hotel-grid{
+        gap:28px;
+    }
+
+    .hotel-card{
+        border-radius:24px;
+    }
+
+    .stats-grid{
+        gap:25px;
+    }
+
+    .why-grid{
+        gap:25px;
+    }
+
+    .testimonial-grid{
+        gap:25px;
+    }
+
+    .footer-grid{
+        gap:35px;
+    }
+
+}
+
+/*=========================================================
+    Large Desktop Fine Tuning
+=========================================================*/
+
+@media (min-width:1601px){
+
+    .container{
+        max-width:1500px;
+    }
+
+    .hero-content h1{
+        font-size:4.5rem;
+    }
+
+    .hero-content p{
+        font-size:1.15rem;
+    }
+
+    .hotel-grid{
+        gap:35px;
+    }
+
+}
+
+/*=========================================================
+    PART 1B
+    Laptop Responsive (1200px - 1024px)
+=========================================================*/
+
+/*=========================================================
+    1200px and Below
+=========================================================*/
+
+@media (max-width:1200px){
+
+    .container{
+        max-width:1140px;
+        padding:0 30px;
+    }
+
+    section{
+        padding:90px 0;
+    }
+
+    /* Navbar */
+
+    .navbar{
+        gap:20px;
+    }
+
+    .nav-links{
+        gap:18px;
+    }
+
+    .nav-links a{
+        font-size:.95rem;
+    }
+
+    /* Hero */
+
+    .hero,
+    .temple-hero{
+        min-height:80vh;
+    }
+
+    .hero-content h1{
+        font-size:3.2rem;
+    }
+
+    .hero-content p{
+        font-size:1rem;
+        max-width:540px;
+    }
+
+    .hero-buttons{
+        flex-wrap:wrap;
+        gap:16px;
+    }
+
+    .hero-image img{
+        max-width:520px;
+    }
+
+    /* Search */
+
+    .search-card{
+        padding:25px;
+    }
+
+    .search-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:20px;
+    }
+
+    /* Hotel Grid */
+
+    .hotel-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    .hotel-card{
+        border-radius:22px;
+    }
+
+    /* Statistics */
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    /* Why Choose */
+
+    .why-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    /* Testimonials */
+
+    .testimonial-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    /* Rating */
+
+    .rating-summary{
+        grid-template-columns:280px 1fr;
+        gap:30px;
+    }
+
+    /* Footer */
+
+    .footer-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:35px;
+    }
+
+}
+
+/*=========================================================
+    1024px and Below
+=========================================================*/
+
+@media (max-width:1024px){
+
+    .container{
+        padding:0 24px;
+    }
+
+    .header{
+        padding:16px 0;
+    }
+
+    .logo{
+        font-size:1.3rem;
+    }
+
+    .hero-content h1{
+        font-size:3rem;
+    }
+
+    .hero-content p{
+        font-size:.98rem;
+    }
+
+    .section-header h2{
+        font-size:2.4rem;
+    }
+
+    .hotel-card{
+        padding:22px;
+    }
+
+    .why-card{
+        padding:30px 24px;
+    }
+
+    .testimonial-card{
+        padding:28px;
+    }
+
+    .review-user img{
+        width:60px;
+        height:60px;
+    }
+
+    .cta-card{
+        padding:40px;
+    }
+
+    .footer{
+        padding:80px 0 30px;
+    }
+
+    .back-to-top{
+        width:52px;
+        height:52px;
+    }
+
+}
+
+/*=========================================================
+    PART 2A
+    TABLET LANDSCAPE (992px)
+=========================================================*/
+
+@media (max-width:992px){
+
+    /*=====================================================
+        GLOBAL
+    =====================================================*/
+
+    .container{
+        max-width:960px;
+        padding:0 22px;
+    }
+
+    section{
+        padding:80px 0;
+    }
+
+    /*=====================================================
+        HEADER
+    =====================================================*/
+
+    .header{
+        padding:14px 0;
+    }
+
+    .navbar{
+        justify-content:space-between;
+        gap:15px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .menu-btn{
+        display:flex;
+        align-items:center;
+        justify-content:center;
+    }
+
+    .login-btn{
+        display:none;
+    }
+
+    /*=====================================================
+        HERO
+    =====================================================*/
+
+    .hero,
+    .temple-hero{
+        min-height:auto;
+        padding:120px 0 80px;
+    }
+
+    .hero .container,
+    .temple-hero .container{
+        display:grid;
+        grid-template-columns:1fr;
+        gap:50px;
+        text-align:center;
+    }
+
+    .hero-content{
+        max-width:100%;
+        margin:0 auto;
+    }
+
+    .hero-content h1{
+        font-size:2.9rem;
+    }
+
+    .hero-content p{
+        max-width:700px;
+        margin:20px auto 30px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .hero-image{
+        order:-1;
+        display:flex;
+        justify-content:center;
+    }
+
+    .hero-image img{
+        width:100%;
+        max-width:500px;
+    }
+
+    /*=====================================================
+        SEARCH
+    =====================================================*/
+
+    .search-grid{
+        grid-template-columns:1fr;
+    }
+
+    .search-card{
+        padding:25px;
+    }
+
+    /*=====================================================
+        HOTEL GRID
+    =====================================================*/
+
+    .hotel-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:24px;
+    }
+
+    .hotel-card{
+        width:100%;
+    }
+
+    /*=====================================================
+        SIDEBAR
+    =====================================================*/
+
+    .hotel-layout{
+        display:block;
+    }
+
+    .sidebar{
+        width:100%;
+        position:relative;
+        top:0;
+        margin-bottom:35px;
+    }
+
+    /*=====================================================
+        STATS
+    =====================================================*/
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    /*=====================================================
+        WHY CHOOSE
+    =====================================================*/
+
+    .why-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    /*=====================================================
+        TESTIMONIALS
+    =====================================================*/
+
+    .rating-summary{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .rating-score{
+        margin-bottom:20px;
+    }
+
+    .testimonial-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    /*=====================================================
+        FAQ
+    =====================================================*/
+
+    .faq-container{
+        max-width:100%;
+    }
+
+    .faq-question{
+        padding:22px 24px;
+    }
+
+    /*=====================================================
+        CONTACT CTA
+    =====================================================*/
+
+    .cta-card{
+        flex-direction:column;
+        text-align:center;
+        gap:35px;
+    }
+
+    .cta-actions{
+        justify-content:center;
+    }
+
+    /*=====================================================
+        FOOTER
+    =====================================================*/
+
+    .footer-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:35px;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+    }
+
+}
+
+/*=========================================================
+    PART 2B
+    TABLET PORTRAIT (768px)
+=========================================================*/
+
+@media (max-width:768px){
+
+    /*=====================================================
+        GLOBAL
+    =====================================================*/
+
+    .container{
+        padding:0 20px;
+    }
+
+    section{
+        padding:70px 0;
+    }
+
+    .section-header{
+        margin-bottom:50px;
+    }
+
+    .section-header h2{
+        font-size:2.2rem;
+        line-height:1.3;
+    }
+
+    .section-header p{
+        font-size:.98rem;
+    }
+
+    /*=====================================================
+        HEADER
+    =====================================================*/
+
+    .header{
+        padding:12px 0;
+    }
+
+    .logo{
+        font-size:1.2rem;
+    }
+
+    .logo i{
+        font-size:1.4rem;
+    }
+
+    .menu-btn{
+        width:45px;
+        height:45px;
+        font-size:1.1rem;
+    }
+
+    /*=====================================================
+        HERO
+    =====================================================*/
+
+    .hero,
+    .temple-hero{
+        padding:110px 0 70px;
+    }
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    .hero-content p{
+        font-size:.95rem;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:center;
+        width:100%;
+    }
+
+    .hero-buttons .primary-btn,
+    .hero-buttons .secondary-btn{
+        width:100%;
+        max-width:320px;
+        justify-content:center;
+    }
+
+    .hero-image img{
+        max-width:420px;
+    }
+
+    /*=====================================================
+        SEARCH
+    =====================================================*/
+
+    .search-card{
+        padding:22px;
+    }
+
+    .search-grid{
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+
+    /*=====================================================
+        HOTEL GRID
+    =====================================================*/
+
+    .hotel-grid{
+        grid-template-columns:1fr;
+        gap:22px;
+    }
+
+    .hotel-card{
+        width:100%;
+    }
+
+    /*=====================================================
+        STATS
+    =====================================================*/
+
+    .stats-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    /*=====================================================
+        WHY CHOOSE
+    =====================================================*/
+
+    .why-grid{
+        grid-template-columns:1fr;
+    }
+
+    .why-card{
+        padding:30px 25px;
+    }
+
+    /*=====================================================
+        TESTIMONIALS
+    =====================================================*/
+
+    .testimonial-grid{
+        grid-template-columns:1fr;
+    }
+
+    .rating-summary{
+        padding:30px;
+    }
+
+    .rating-row{
+        grid-template-columns:60px 1fr 45px;
+        gap:10px;
+    }
+
+    .review-statistics{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    /*=====================================================
+        FAQ
+    =====================================================*/
+
+    .faq-question{
+        padding:20px;
+        font-size:1rem;
+    }
+
+    .faq-answer{
+        padding:0 20px;
+    }
+
+    .faq-item.active .faq-answer{
+        padding:0 20px 20px;
+    }
+
+    /*=====================================================
+        CONTACT CTA
+    =====================================================*/
+
+    .cta-card{
+        padding:35px 25px;
+        gap:25px;
+    }
+
+    .cta-text h2{
+        font-size:2rem;
+    }
+
+    .cta-actions{
+        width:100%;
+        flex-direction:column;
+    }
+
+    .cta-actions .primary-btn,
+    .cta-actions .secondary-btn{
+        width:100%;
+        justify-content:center;
+    }
+
+    /*=====================================================
+        FOOTER
+    =====================================================*/
+
+    .footer{
+        padding:70px 0 25px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+        gap:30px;
+    }
+
+    .footer-bottom{
+        text-align:center;
+    }
+
+    .footer-bottom-links{
+        justify-content:center;
+        gap:16px;
+    }
+
+    .social-links{
+        justify-content:center;
+    }
+
+    /*=====================================================
+        BACK TO TOP
+    =====================================================*/
+
+    .back-to-top{
+        right:18px;
+        bottom:18px;
+        width:48px;
+        height:48px;
+        font-size:1rem;
+    }
+
+}
+
+/*=========================================================
+    PART 3A
+    LARGE MOBILE DEVICES (576px)
+=========================================================*/
+
+@media (max-width:576px){
+
+    /*=====================================================
+        GLOBAL
+    =====================================================*/
+
+    .container{
+        padding:0 16px;
+    }
+
+    section{
+        padding:60px 0;
+    }
+
+    .section-header{
+        margin-bottom:40px;
+    }
+
+    .section-badge{
+        padding:8px 18px;
+        font-size:.82rem;
+    }
+
+    .section-header h2{
+        font-size:1.9rem;
+        line-height:1.3;
+    }
+
+    .section-header p{
+        font-size:.92rem;
+        line-height:1.7;
+    }
+
+    /*=====================================================
+        HEADER
+    =====================================================*/
+
+    .header{
+        padding:10px 0;
+    }
+
+    .logo{
+        font-size:1.1rem;
+    }
+
+    .logo i{
+        font-size:1.2rem;
+    }
+
+    .menu-btn{
+        width:42px;
+        height:42px;
+        font-size:1rem;
+    }
+
+    /*=====================================================
+        HERO
+    =====================================================*/
+
+    .hero,
+    .temple-hero{
+        padding:100px 0 60px;
+    }
+
+    .hero-content h1{
+        font-size:2rem;
+        line-height:1.3;
+    }
+
+    .hero-content p{
+        font-size:.9rem;
+        margin:18px auto 28px;
+    }
+
+    .hero-buttons{
+        gap:14px;
+    }
+
+    .hero-buttons .primary-btn,
+    .hero-buttons .secondary-btn{
+        width:100%;
+        max-width:100%;
+        padding:14px 22px;
+        font-size:.95rem;
+    }
+
+    .hero-image img{
+        max-width:320px;
+    }
+
+    /*=====================================================
+        SEARCH
+    =====================================================*/
+
+    .search-card{
+        padding:18px;
+        border-radius:18px;
+    }
+
+    .search-grid{
+        gap:16px;
+    }
+
+    .search-card input,
+    .search-card select{
+        height:50px;
+        font-size:.9rem;
+    }
+
+    .search-card button{
+        width:100%;
+    }
+
+    /*=====================================================
+        HOTEL CARDS
+    =====================================================*/
+
+    .hotel-grid{
+        gap:20px;
+    }
+
+    .hotel-card{
+        border-radius:18px;
+    }
+
+    .hotel-image{
+        height:220px;
+    }
+
+    .hotel-content{
+        padding:20px;
+    }
+
+    .hotel-content h3{
+        font-size:1.2rem;
+    }
+
+    .hotel-price{
+        font-size:1.35rem;
+    }
+
+    /*=====================================================
+        STATS
+    =====================================================*/
+
+    .stats-grid{
+        gap:18px;
+    }
+
+    .stat-card{
+        padding:22px;
+    }
+
+    .stat-card h3{
+        font-size:2rem;
+    }
+
+    /*=====================================================
+        WHY CHOOSE
+    =====================================================*/
+
+    .why-card{
+        padding:24px 20px;
+        border-radius:18px;
+    }
+
+    .why-icon{
+        width:64px;
+        height:64px;
+        font-size:1.6rem;
+    }
+
+    /*=====================================================
+        TESTIMONIALS
+    =====================================================*/
+
+    .rating-summary{
+        padding:24px;
+    }
+
+    .rating-score h2{
+        font-size:3rem;
+    }
+
+    .testimonial-card{
+        padding:24px 20px;
+        border-radius:18px;
+    }
+
+    .review-user img{
+        width:52px;
+        height:52px;
+    }
+
+    .review-statistics{
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+
+    /*=====================================================
+        FAQ
+    =====================================================*/
+
+    .faq-question{
+        padding:18px;
+        font-size:.95rem;
+    }
+
+    .faq-question i{
+        width:36px;
+        height:36px;
+        font-size:.85rem;
+    }
+
+    .faq-answer{
+        padding:0 18px;
+    }
+
+    .faq-item.active .faq-answer{
+        padding:0 18px 18px;
+    }
+
+    /*=====================================================
+        CTA
+    =====================================================*/
+
+    .cta-card{
+        padding:28px 20px;
+        border-radius:20px;
+    }
+
+    .cta-text h2{
+        font-size:1.8rem;
+    }
+
+    .cta-text p{
+        font-size:.92rem;
+    }
+
+    /*=====================================================
+        FOOTER
+    =====================================================*/
+
+    .footer{
+        padding:60px 0 20px;
+    }
+
+    .footer-logo{
+        justify-content:center;
+    }
+
+    .footer-column{
+        text-align:center;
+    }
+
+    .footer-column h3::after{
+        left:50%;
+        transform:translateX(-50%);
+    }
+
+    .newsletter-form{
+        margin-top:20px;
+    }
+
+    .newsletter-form input{
+        padding:14px 16px;
+        font-size:.9rem;
+    }
+
+    .footer-bottom{
+        gap:15px;
+    }
+
+    .footer-bottom p{
+        font-size:.85rem;
+    }
+
+    .footer-bottom-links{
+        gap:14px;
+    }
+
+    .footer-bottom-links a{
+        font-size:.85rem;
+    }
+
+    /*=====================================================
+        BACK TO TOP
+    =====================================================*/
+
+    .back-to-top{
+        width:45px;
+        height:45px;
+        right:15px;
+        bottom:15px;
+        font-size:.95rem;
+    }
+
+}
+
+/*=========================================================
+    PART 3B
+    SMALL MOBILE DEVICES (480px)
+=========================================================*/
+
+@media (max-width:480px){
+
+    /*=====================================================
+        GLOBAL
+    =====================================================*/
+
+    html{
+        font-size:15px;
+    }
+
+    .container{
+        padding:0 14px;
+    }
+
+    section{
+        padding:55px 0;
+    }
+
+    /*=====================================================
+        HEADER
+    =====================================================*/
+
+    .header{
+        padding:8px 0;
+    }
+
+    .logo{
+        font-size:1rem;
+        gap:8px;
+    }
+
+    .logo img,
+    .logo i{
+        width:36px;
+        height:36px;
+        font-size:1rem;
+    }
+
+    .menu-btn{
+        width:40px;
+        height:40px;
+        font-size:.95rem;
+    }
+
+    /*=====================================================
+        HERO
+    =====================================================*/
+
+    .hero,
+    .temple-hero{
+        padding:90px 0 50px;
+    }
+
+    .hero-content h1{
+        font-size:1.75rem;
+        line-height:1.35;
+    }
+
+    .hero-content p{
+        font-size:.88rem;
+        margin:16px auto 24px;
+    }
+
+    .hero-image img{
+        max-width:280px;
+    }
+
+    /*=====================================================
+        BUTTONS
+    =====================================================*/
+
+    .primary-btn,
+    .secondary-btn{
+        width:100%;
+        min-height:48px;
+        padding:14px 20px;
+        font-size:.9rem;
+    }
+
+    /*=====================================================
+        SEARCH
+    =====================================================*/
+
+    .search-card{
+        padding:16px;
+        border-radius:16px;
+    }
+
+    .search-card input,
+    .search-card select{
+        height:48px;
+        font-size:.9rem;
+    }
+
+    /*=====================================================
+        HOTEL CARD
+    =====================================================*/
+
+    .hotel-card{
+        border-radius:16px;
+    }
+
+    .hotel-image{
+        height:200px;
+    }
+
+    .hotel-content{
+        padding:18px;
+    }
+
+    .hotel-content h3{
+        font-size:1.1rem;
+    }
+
+    .hotel-meta{
+        flex-wrap:wrap;
+        gap:8px;
+    }
+
+    .hotel-price{
+        font-size:1.25rem;
+    }
+
+    /*=====================================================
+        STATS
+    =====================================================*/
+
+    .stat-card{
+        padding:20px;
+        border-radius:18px;
+    }
+
+    .stat-card h3{
+        font-size:1.8rem;
+    }
+
+    /*=====================================================
+        WHY CHOOSE
+    =====================================================*/
+
+    .why-card{
+        padding:20px;
+    }
+
+    .why-icon{
+        width:58px;
+        height:58px;
+        font-size:1.4rem;
+        margin-bottom:18px;
+    }
+
+    /*=====================================================
+        TESTIMONIALS
+    =====================================================*/
+
+    .rating-summary{
+        padding:20px;
+        border-radius:20px;
+    }
+
+    .rating-score h2{
+        font-size:2.6rem;
+    }
+
+    .testimonial-card{
+        padding:20px;
+    }
+
+    .review-user{
+        gap:12px;
+    }
+
+    .review-user img{
+        width:48px;
+        height:48px;
+    }
+
+    /*=====================================================
+        FAQ
+    =====================================================*/
+
+    .faq-item{
+        border-radius:16px;
+    }
+
+    .faq-question{
+        padding:16px;
+        font-size:.92rem;
+    }
+
+    .faq-question i{
+        width:34px;
+        height:34px;
+        font-size:.8rem;
+    }
+
+    .faq-answer{
+        padding:0 16px;
+    }
+
+    .faq-item.active .faq-answer{
+        padding:0 16px 16px;
+    }
+
+    /*=====================================================
+        CTA
+    =====================================================*/
+
+    .cta-card{
+        padding:24px 18px;
+        border-radius:18px;
+    }
+
+    .cta-text h2{
+        font-size:1.6rem;
+    }
+
+    .cta-actions{
+        gap:12px;
+    }
+
+    /*=====================================================
+        FOOTER
+    =====================================================*/
+
+    .footer{
+        padding:50px 0 18px;
+    }
+
+    .footer-logo{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .footer-logo span{
+        font-size:1.15rem;
+    }
+
+    .footer-column h3{
+        font-size:1rem;
+    }
+
+    .footer-column p,
+    .footer-column li,
+    .footer-column a{
+        font-size:.88rem;
+    }
+
+    .social-links{
+        gap:10px;
+    }
+
+    .social-links a{
+        width:42px;
+        height:42px;
+        font-size:.95rem;
+    }
+
+    .newsletter-form input{
+        height:46px;
+    }
+
+    .footer-bottom{
+        margin-top:25px;
+    }
+
+    .footer-bottom-links{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    /*=====================================================
+        BACK TO TOP
+    =====================================================*/
+
+    .back-to-top{
+        width:42px;
+        height:42px;
+        right:12px;
+        bottom:12px;
+        font-size:.9rem;
+    }
+
+}
+
+/*=========================================================
+    PART 4A
+    ULTRA SMALL DEVICES (360px)
+=========================================================*/
+
+@media (max-width:360px){
+
+    /*=====================================================
+        GLOBAL
+    =====================================================*/
+
+    html{
+        font-size:14px;
+    }
+
+    body{
+        overflow-x:hidden;
+    }
+
+    .container{
+        width:100%;
+        padding:0 12px;
+    }
+
+    section{
+        padding:45px 0;
+    }
+
+    /*=====================================================
+        HEADER
+    =====================================================*/
+
+    .header{
+        padding:8px 0;
+    }
+
+    .logo{
+        font-size:.95rem;
+        gap:6px;
+    }
+
+    .logo img,
+    .logo i{
+        width:32px;
+        height:32px;
+        font-size:.95rem;
+    }
+
+    .menu-btn{
+        width:38px;
+        height:38px;
+        font-size:.9rem;
+    }
+
+    /*=====================================================
+        HERO
+    =====================================================*/
+
+    .hero,
+    .temple-hero{
+        padding:80px 0 45px;
+    }
+
+    .hero-content h1{
+        font-size:1.55rem;
+        line-height:1.4;
+    }
+
+    .hero-content p{
+        font-size:.82rem;
+        line-height:1.7;
+    }
+
+    .hero-image img{
+        max-width:240px;
+    }
+
+    /*=====================================================
+        BUTTONS
+    =====================================================*/
+
+    .primary-btn,
+    .secondary-btn{
+        width:100%;
+        min-height:45px;
+        padding:12px 18px;
+        font-size:.85rem;
+    }
+
+    /*=====================================================
+        SEARCH
+    =====================================================*/
+
+    .search-card{
+        padding:14px;
+        border-radius:14px;
+    }
+
+    .search-card input,
+    .search-card select,
+    .search-card button{
+        height:45px;
+        font-size:.85rem;
+    }
+
+    /*=====================================================
+        HOTEL CARD
+    =====================================================*/
+
+    .hotel-card{
+        border-radius:14px;
+    }
+
+    .hotel-image{
+        height:180px;
+    }
+
+    .hotel-content{
+        padding:16px;
+    }
+
+    .hotel-content h3{
+        font-size:1rem;
+    }
+
+    .hotel-meta{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:6px;
+    }
+
+    .hotel-price{
+        font-size:1.15rem;
+    }
+
+    /*=====================================================
+        STATS
+    =====================================================*/
+
+    .stat-card{
+        padding:18px;
+    }
+
+    .stat-card h3{
+        font-size:1.6rem;
+    }
+
+    .stat-card p{
+        font-size:.85rem;
+    }
+
+    /*=====================================================
+        WHY CHOOSE
+    =====================================================*/
+
+    .why-card{
+        padding:18px;
+    }
+
+    .why-icon{
+        width:52px;
+        height:52px;
+        font-size:1.2rem;
+    }
+
+    .why-card h3{
+        font-size:1rem;
+    }
+
+    .why-card p{
+        font-size:.85rem;
+    }
+
+    /*=====================================================
+        TESTIMONIALS
+    =====================================================*/
+
+    .rating-summary{
+        padding:18px;
+    }
+
+    .rating-score h2{
+        font-size:2.2rem;
+    }
+
+    .testimonial-card{
+        padding:18px;
+    }
+
+    .review-user{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .review-user img{
+        width:44px;
+        height:44px;
+    }
+
+    .review-user h4{
+        font-size:.95rem;
+    }
+
+    /*=====================================================
+        FAQ
+    =====================================================*/
+
+    .faq-question{
+        padding:15px;
+        font-size:.88rem;
+    }
+
+    .faq-question span{
+        padding-right:10px;
+    }
+
+    .faq-question i{
+        width:30px;
+        height:30px;
+        font-size:.75rem;
+    }
+
+    .faq-answer{
+        padding:0 15px;
+    }
+
+    .faq-item.active .faq-answer{
+        padding:0 15px 15px;
+    }
+
+    .faq-answer p{
+        font-size:.85rem;
+    }
+
+    /*=====================================================
+        CTA
+    =====================================================*/
+
+    .cta-card{
+        padding:20px 16px;
+        border-radius:16px;
+    }
+
+    .cta-text h2{
+        font-size:1.45rem;
+    }
+
+    .cta-text p{
+        font-size:.85rem;
+    }
+
+    /*=====================================================
+        FOOTER
+    =====================================================*/
+
+    .footer{
+        padding:40px 0 15px;
+    }
+
+    .footer-grid{
+        gap:24px;
+    }
+
+    .footer-logo span{
+        font-size:1rem;
+    }
+
+    .footer-column h3{
+        font-size:.95rem;
+    }
+
+    .footer-column p,
+    .footer-column li,
+    .footer-column a{
+        font-size:.82rem;
+    }
+
+    .social-links a{
+        width:38px;
+        height:38px;
+        font-size:.85rem;
+    }
+
+    .newsletter-form input{
+        height:44px;
+        font-size:.85rem;
+    }
+
+    .footer-bottom p{
+        font-size:.8rem;
+    }
+
+    /*=====================================================
+        BACK TO TOP
+    =====================================================*/
+
+    .back-to-top{
+        width:38px;
+        height:38px;
+        right:10px;
+        bottom:10px;
+        font-size:.8rem;
+    }
+
+}
+
+/*=========================================================
+    PART 5A
+    FINAL RESPONSIVE OPTIMIZATIONS
+    Production Ready
+=========================================================*/
+
+/*=========================================================
+    LANDSCAPE MOBILE
+=========================================================*/
+
+@media (max-height:600px) and (orientation:landscape){
+
+    .hero,
+    .temple-hero{
+        min-height:auto;
+        padding:100px 0 60px;
+    }
+
+    .hero .container,
+    .temple-hero .container{
+        gap:30px;
+    }
+
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+
+    .hero-image img{
+        max-width:320px;
+    }
+
+}
+
+/*=========================================================
+    LARGE LANDSCAPE TABLETS
+=========================================================*/
+
+@media (orientation:landscape) and (max-width:1024px){
+
+    .hero .container{
+        grid-template-columns:1fr 1fr;
+        text-align:left;
+        align-items:center;
+    }
+
+    .hero-buttons{
+        justify-content:flex-start;
+    }
+
+}
+
+/*=========================================================
+    ACCESSIBILITY
+=========================================================*/
+
+@media (prefers-reduced-motion:reduce){
+
+    *,
+    *::before,
+    *::after{
+        animation-duration:0.01ms !important;
+        animation-iteration-count:1 !important;
+        transition-duration:0.01ms !important;
+        scroll-behavior:auto !important;
+    }
+
+}
+
+/*=========================================================
+    HIGH DPI / RETINA
+=========================================================*/
+
+@media (-webkit-min-device-pixel-ratio:2),
+       (min-resolution:192dpi){
+
+    img{
+        image-rendering:auto;
+    }
+
+}
+
+/*=========================================================
+    PRINT STYLES
+=========================================================*/
+
+@media print{
+
+    *{
+        box-shadow:none !important;
+        text-shadow:none !important;
+        animation:none !important;
+        transition:none !important;
+    }
+
+    body{
+        background:#ffffff;
+        color:#000000;
+    }
+
+    .header,
+    .footer,
+    .back-to-top,
+    .hero-buttons,
+    .search-card,
+    .newsletter-form,
+    .social-links,
+    video,
+    iframe{
+        display:none !important;
+    }
+
+    section{
+        padding:20px 0;
+        page-break-inside:avoid;
+    }
+
+    img{
+        max-width:100%;
+        page-break-inside:avoid;
+    }
+
+    a{
+        color:#000;
+        text-decoration:none;
+    }
+
+}
+
+/*=========================================================
+    TOUCH DEVICES
+=========================================================*/
+
+@media (hover:none){
+
+    .hotel-card:hover,
+    .why-card:hover,
+    .testimonial-card:hover,
+    .review-stat:hover,
+    .trust-item:hover{
+        transform:none;
+    }
+
+}
+
+/*=========================================================
+    SAFE AREA SUPPORT
+=========================================================*/
+
+@supports (padding:max(0px)){
+
+    body{
+        padding-left:max(0px, env(safe-area-inset-left));
+        padding-right:max(0px, env(safe-area-inset-right));
+    }
+
+}
+
+/*=========================================================
+    SMOOTH SCROLLING
+=========================================================*/
+
+html{
+    scroll-behavior:smooth;
+}
+
+/*=========================================================
+    HORIZONTAL OVERFLOW FIX
+=========================================================*/
+
+html,
+body{
+    max-width:100%;
+    overflow-x:hidden;
+}
+
+/*=========================================================
+    MEDIA ELEMENTS
+=========================================================*/
+
+img,
+video,
+iframe,
+canvas{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+/*=========================================================
+    BUTTON IMPROVEMENTS
+=========================================================*/
+
+button,
+.primary-btn,
+.secondary-btn{
+    -webkit-tap-highlight-color:transparent;
+    touch-action:manipulation;
+}
+
+/*=========================================================
+    FORM ELEMENTS
+=========================================================*/
+
+input,
+textarea,
+select{
+    max-width:100%;
+}
+
+/*=========================================================
+    TABLE RESPONSIVE
+=========================================================*/
+
+table{
+    width:100%;
+    display:block;
+    overflow-x:auto;
+}
+
+/*=========================================================
+    FLEX & GRID SAFETY
+=========================================================*/
+
+.row,
+.grid,
+.hotel-grid,
+.testimonial-grid,
+.stats-grid,
+.why-grid,
+.footer-grid{
+    min-width:0;
+}
+
+/*=========================================================
+    FINAL PERFORMANCE
+=========================================================*/
+
+.hotel-card,
+.why-card,
+.testimonial-card,
+.review-stat,
+.trust-item,
+.cta-card{
+    will-change:transform;
+}
+
+/*=========================================================
+    END OF RESPONSIVE.CSS
+=========================================================*/
+
+/*====================================================
+CONTACT PAGE RESPONSIVE
+====================================================*/
+
+
+/*==========================
+Large Laptop
+==========================*/
+
+@media (max-width:1200px){
+
+    .hero-content h1{
+        font-size:3.2rem;
+    }
+
+    .contact-wrapper{
+        gap:40px;
+    }
+
+    .hours-wrapper{
+        gap:40px;
+    }
+
+}
+
+
+
+/*==========================
+Laptop
+==========================*/
+
+@media (max-width:992px){
+
+    .contact-hero{
+
+        padding:150px 0 100px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:2.8rem;
+
+    }
+
+    .hero-content p{
+
+        font-size:1rem;
+
+    }
+
+    .contact-wrapper{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .hours-wrapper{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .contact-form{
+
+        margin-top:20px;
+
+    }
+
+    .hours-content{
+
+        text-align:center;
+
+    }
+
+    .section-title h2{
+
+        font-size:2.3rem;
+
+    }
+
+}
+
+
+
+/*==========================
+Tablet
+==========================*/
+
+@media (max-width:768px){
+
+    .contact-hero{
+
+        padding:130px 0 90px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:2.2rem;
+
+        line-height:1.3;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .btn-primary,
+    .btn-secondary{
+
+        width:230px;
+
+        justify-content:center;
+
+    }
+
+    .row{
+
+        grid-template-columns:1fr;
+
+        gap:0;
+
+    }
+
+    .contact-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .social-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+    .newsletter-box{
+
+        padding:50px 30px;
+
+    }
+
+    .newsletter-form{
+
+        flex-direction:column;
+
+    }
+
+    .newsletter-form input{
+
+        width:100%;
+
+    }
+
+}
+
+
+
+/*==========================
+Mobile
+==========================*/
+
+@media (max-width:576px){
+
+    .contact-hero{
+
+        padding:120px 0 80px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:1.9rem;
+
+    }
+
+    .hero-content p{
+
+        font-size:.95rem;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:.8rem;
+
+        padding:8px 16px;
+
+    }
+
+    .section-title{
+
+        margin-bottom:50px;
+
+    }
+
+    .section-title h2{
+
+        font-size:1.8rem;
+
+    }
+
+    .contact-card{
+
+        padding:30px 25px;
+
+    }
+
+    .contact-card .icon{
+
+        width:70px;
+
+        height:70px;
+
+        font-size:28px;
+
+    }
+
+    .contact-form{
+
+        padding:30px 20px;
+
+    }
+
+    .hours-card{
+
+        padding:30px 20px;
+
+    }
+
+    .hours-card li{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:8px;
+
+    }
+
+    .faq-question{
+
+        font-size:16px;
+
+        padding:18px;
+
+    }
+
+    .faq-answer{
+
+        padding:0 18px 18px;
+
+    }
+
+    .social-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .social-card{
+
+        padding:35px;
+
+    }
+
+    .newsletter-box{
+
+        padding:40px 20px;
+
+    }
+
+    .newsletter-box h2{
+
+        font-size:1.7rem;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+}
+
+
+
+/*==========================
+Small Mobile
+==========================*/
+
+@media (max-width:400px){
+
+    .hero-content h1{
+
+        font-size:1.6rem;
+
+    }
+
+    .btn-primary,
+    .btn-secondary{
+
+        width:100%;
+
+    }
+
+    .contact-card{
+
+        padding:25px 20px;
+
+    }
+
+    .newsletter-box{
+
+        padding:35px 15px;
+
+    }
+
+}
+
+/*====================================================
+GALLERY PAGE RESPONSIVE
+====================================================*/
+
+/*==============================
+Large Desktop (1400px)
+==============================*/
+
+@media (max-width:1400px){
+
+    .gallery-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+}
+
+
+
+/*==============================
+Laptop (1200px)
+==============================*/
+
+@media (max-width:1200px){
+
+    .gallery-hero{
+
+        padding:160px 0 100px;
+
+    }
+
+    .gallery-hero h1{
+
+        font-size:3.2rem;
+
+    }
+
+    .gallery-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .highlight-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .video-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+
+/*==============================
+Tablet Landscape (992px)
+==============================*/
+
+@media (max-width:992px){
+
+    .gallery-hero{
+
+        padding:140px 0 90px;
+
+    }
+
+    .gallery-hero h1{
+
+        font-size:2.7rem;
+
+    }
+
+    .gallery-hero p{
+
+        font-size:1rem;
+
+    }
+
+    .gallery-filter{
+
+        gap:12px;
+
+    }
+
+    .filter-btn{
+
+        padding:12px 22px;
+
+        font-size:15px;
+
+    }
+
+    .gallery-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+        gap:20px;
+
+    }
+
+    .gallery-item img{
+
+        height:260px;
+
+    }
+
+    .highlight-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .video-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .newsletter-box{
+
+        padding:55px 35px;
+
+    }
+
+}
+
+
+
+/*==============================
+Tablet Portrait (768px)
+==============================*/
+
+@media (max-width:768px){
+
+    .gallery-hero{
+
+        padding:120px 0 80px;
+
+    }
+
+    .gallery-hero h1{
+
+        font-size:2.2rem;
+
+    }
+
+    .gallery-hero p{
+
+        font-size:.95rem;
+
+    }
+
+    .gallery-filter{
+
+        justify-content:center;
+
+    }
+
+    .filter-btn{
+
+        min-width:140px;
+
+    }
+
+    .gallery-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .gallery-item img{
+
+        height:280px;
+
+    }
+
+    .highlight-card img{
+
+        height:230px;
+
+    }
+
+    .video-card img{
+
+        height:230px;
+
+    }
+
+    .newsletter-box h2{
+
+        font-size:2rem;
+
+    }
+
+    .newsletter-form{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    .newsletter-form input,
+    .newsletter-form button{
+
+        width:100%;
+
+    }
+
+}
+
+
+
+/*==============================
+Mobile (576px)
+==============================*/
+
+@media (max-width:576px){
+
+    .gallery-hero{
+
+        padding:110px 0 70px;
+
+    }
+
+    .gallery-hero h1{
+
+        font-size:1.8rem;
+
+    }
+
+    .gallery-hero p{
+
+        font-size:.9rem;
+
+        line-height:1.7;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:.8rem;
+
+        padding:8px 16px;
+
+    }
+
+    .section-title{
+
+        margin-bottom:45px;
+
+    }
+
+    .section-title h2{
+
+        font-size:1.8rem;
+
+    }
+
+    .gallery-filter{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .filter-btn{
+
+        width:220px;
+
+    }
+
+    .gallery-item{
+
+        border-radius:18px;
+
+    }
+
+    .gallery-item img{
+
+        height:220px;
+
+    }
+
+    .gallery-overlay{
+
+        padding:18px;
+
+    }
+
+    .gallery-overlay h3{
+
+        font-size:18px;
+
+    }
+
+    .gallery-overlay p{
+
+        font-size:14px;
+
+    }
+
+    .highlight-card{
+
+        border-radius:18px;
+
+    }
+
+    .highlight-card img{
+
+        height:210px;
+
+    }
+
+    .highlight-content{
+
+        padding:20px;
+
+    }
+
+    .video-card{
+
+        border-radius:18px;
+
+    }
+
+    .video-card img{
+
+        height:210px;
+
+    }
+
+    .play-button{
+
+        width:60px;
+
+        height:60px;
+
+        font-size:20px;
+
+    }
+
+    .newsletter-box{
+
+        padding:40px 20px;
+
+    }
+
+    .newsletter-box h2{
+
+        font-size:1.6rem;
+
+    }
+
+    .close-lightbox{
+
+        top:20px;
+
+        right:20px;
+
+        font-size:35px;
+
+    }
+
+}
+
+
+
+/*==============================
+Small Mobile (400px)
+==============================*/
+
+@media (max-width:400px){
+
+    .gallery-hero h1{
+
+        font-size:1.5rem;
+
+    }
+
+    .gallery-item img{
+
+        height:190px;
+
+    }
+
+    .highlight-card img{
+
+        height:180px;
+
+    }
+
+    .video-card img{
+
+        height:180px;
+
+    }
+
+    .filter-btn{
+
+        width:100%;
+
+    }
+
+    .newsletter-box{
+
+        padding:30px 15px;
+
+    }
+
+    .newsletter-box h2{
+
+        font-size:1.4rem;
+
+    }
+
+}
+
+/*====================================================
+BLOG PAGE RESPONSIVE
+====================================================*/
+
+
+/*==================================
+Large Laptop (1200px)
+==================================*/
+
+@media (max-width:1200px){
+
+    .blog-hero{
+
+        padding:160px 0 100px;
+
+    }
+
+    .blog-hero h1{
+
+        font-size:3.3rem;
+
+    }
+
+    .featured-card{
+
+        gap:30px;
+
+    }
+
+    .featured-content{
+
+        padding:40px;
+
+    }
+
+    .featured-content h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .blog-wrapper{
+
+        gap:35px;
+
+    }
+
+}
+
+
+
+/*==================================
+Laptop (992px)
+==================================*/
+
+@media (max-width:992px){
+
+    .blog-hero{
+
+        padding:140px 0 90px;
+
+    }
+
+    .blog-hero h1{
+
+        font-size:2.8rem;
+
+    }
+
+    .featured-card{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .featured-image img{
+
+        min-height:380px;
+
+    }
+
+    .featured-content{
+
+        padding:35px;
+
+    }
+
+    .blog-wrapper{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .blog-sidebar{
+
+        position:static;
+
+    }
+
+    .blog-posts{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+
+/*==================================
+Tablet (768px)
+==================================*/
+
+@media (max-width:768px){
+
+    .blog-hero{
+
+        padding:120px 0 80px;
+
+    }
+
+    .blog-hero h1{
+
+        font-size:2.2rem;
+
+    }
+
+    .blog-hero p{
+
+        font-size:.95rem;
+
+    }
+
+    .featured-content{
+
+        padding:30px;
+
+    }
+
+    .featured-content h2{
+
+        font-size:2rem;
+
+    }
+
+    .blog-meta{
+
+        gap:12px;
+
+        font-size:.9rem;
+
+    }
+
+    .search-box{
+
+        border-radius:18px;
+
+    }
+
+    .search-box input{
+
+        padding:18px;
+
+    }
+
+    .search-box button{
+
+        width:60px;
+
+        height:60px;
+
+    }
+
+    .blog-posts{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .blog-card img{
+
+        height:250px;
+
+    }
+
+    .pagination{
+
+        gap:10px;
+
+    }
+
+}
+
+
+
+/*==================================
+Mobile (576px)
+==================================*/
+
+@media (max-width:576px){
+
+    .blog-hero{
+
+        padding:110px 0 70px;
+
+    }
+
+    .blog-hero h1{
+
+        font-size:1.8rem;
+
+    }
+
+    .blog-hero p{
+
+        font-size:.9rem;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:.8rem;
+
+        padding:8px 18px;
+
+    }
+
+    .featured-content{
+
+        padding:25px;
+
+    }
+
+    .featured-content h2{
+
+        font-size:1.7rem;
+
+    }
+
+    .featured-image img{
+
+        min-height:260px;
+
+    }
+
+    .blog-meta{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .blog-info{
+
+        padding:22px;
+
+    }
+
+    .blog-info h3{
+
+        font-size:1.3rem;
+
+    }
+
+    .sidebar-widget{
+
+        padding:25px 20px;
+
+    }
+
+    .popular-post{
+
+        align-items:flex-start;
+
+    }
+
+    .popular-post img{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+    .tags{
+
+        gap:10px;
+
+    }
+
+    .tags a{
+
+        font-size:13px;
+
+        padding:8px 14px;
+
+    }
+
+    .newsletter-widget .btn-primary{
+
+        padding:14px;
+
+    }
+
+    .pagination a{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+}
+
+
+
+/*==================================
+Small Mobile (400px)
+==================================*/
+
+@media (max-width:400px){
+
+    .blog-hero h1{
+
+        font-size:1.5rem;
+
+    }
+
+    .featured-content{
+
+        padding:20px;
+
+    }
+
+    .featured-content h2{
+
+        font-size:1.5rem;
+
+    }
+
+    .featured-image img{
+
+        min-height:220px;
+
+    }
+
+    .search-box{
+
+        flex-direction:column;
+
+        border-radius:20px;
+
+    }
+
+    .search-box input{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .search-box button{
+
+        width:100%;
+
+        border-radius:0 0 20px 20px;
+
+    }
+
+    .blog-card img{
+
+        height:200px;
+
+    }
+
+    .blog-footer{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:12px;
+
+    }
+
+    .popular-post{
+
+        flex-direction:column;
+
+    }
+
+    .popular-post img{
+
+        width:100%;
+
+        height:180px;
+
+    }
+
+    .pagination{
+
+        gap:8px;
+
+    }
+
+    .pagination a{
+
+        width:38px;
+
+        height:38px;
+
+        font-size:14px;
+
+    }
+
+}
+
+
+
+/*==================================
+Extra Small Devices (320px)
+==================================*/
+
+@media (max-width:320px){
+
+    .blog-hero{
+
+        padding:100px 0 60px;
+
+    }
+
+    .blog-hero h1{
+
+        font-size:1.35rem;
+
+    }
+
+    .featured-content h2{
+
+        font-size:1.35rem;
+
+    }
+
+    .blog-info{
+
+        padding:18px;
+
+    }
+
+    .sidebar-widget{
+
+        padding:18px;
+
+    }
+
+    .newsletter-widget input{
+
+        padding:14px 16px;
+
+    }
+
+}
+@media (max-width: 992px) {
+    .menu-toggle {
+        display: block !important;
+        font-size: 24px;
+        color: var(--primary-color, #ff9933);
+        cursor: pointer;
+    }
+    .mobile-buttons .whatsapp-chat-btn {
+        display: inline-block;
+        width: 90%;
+        margin: 20px auto;
+        padding: 8px 15px !important;
+        font-size: 16px;
+    }
+}
+

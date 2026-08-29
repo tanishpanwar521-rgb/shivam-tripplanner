@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ <title>Gallery | Ujjain Trip Planner</title>
+
+ <meta name="description"
+ content="Explore the beautiful temples, hotels, restaurants, festivals and attractions of Ujjain.">
+
+ <!-- Google Fonts -->
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+ rel="stylesheet">
+
+ <!-- Font Awesome -->
+ <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+ <!-- CSS -->
+ <link rel="stylesheet" href="css/style.css">
+ <link rel="stylesheet" href="css/responsive.css">
+ <link rel="stylesheet" href="css/animations.css">
+
+ <link rel="manifest" href="manifest.json">
+ <meta name="theme-color" content="#ff9933">
+ <link rel="apple-touch-icon" href="assets/icons/logo.png">
+</head>
+
+<body>
+
+<!--================ HEADER =================-->
+
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <header class="header">
+ <nav class="navbar">
+ <a href="index.html" class="logo">
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+ <span>Ujjain Trip Planner</span>
+ </a>
+ <ul class="nav-links">
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ <div class="menu-toggle" id="menuToggle">
+ <i class="fas fa-bars"></i>
+ </div>
+ </nav>
+ </header>
+
+ <aside class="mobile-menu">
+ <div class="mobile-header">
+ <h2>Menu</h2>
+ <i class="fa-solid fa-xmark close-menu"></i>
+ </div>
+ <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <div class="mobile-buttons">
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ </div>
+ </aside>
+
+ <div class="overlay"></div>
+
+<!--================ HERO =================-->
+
+<section class="gallery-hero">
+
+ <div class="overlay"></div>
+
+ <div class="container">
+
+ <div class="hero-content">
+
+ <span class="hero-subtitle">
+
+ Explore the Spiritual Beauty of Ujjain
+
+ </span>
+
+ <h1>
+
+ Photo Gallery
+
+ </h1>
+
+ <p>
+
+ Discover temples, hotels, restaurants, festivals,
+ ghats and unforgettable moments from your journey
+ through Ujjain.
+
+ </p>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--================ BREADCRUMB =================-->
+
+<section class="breadcrumb-section">
+
+ <div class="container">
+
+ <div class="breadcrumb">
+
+ <a href="index.html">
+
+ Home
+
+ </a>
+
+ <span>/</span>
+
+ <span class="active">
+
+ Gallery
+
+ </span>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--================ GALLERY FILTER =================-->
+
+<section class="gallery-section">
+
+ <div class="container">
+
+ <div class="section-title">
+
+ <span>
+
+ EXPLORE
+
+ </span>
+
+ <h2>
+
+ Ujjain Gallery
+
+ </h2>
+
+ <p>
+
+ Browse our collection of temples, hotels,
+ restaurants and festivals.
+
+ </p>
+
+ </div>
+
+ <div class="gallery-filter">
+
+ <button class="filter-btn active" data-filter="all">
+
+ All
+
+ </button>
+
+ <button class="filter-btn" data-filter="temple">
+
+ Temples
+
+ </button>
+
+ <button class="filter-btn" data-filter="hotel">
+
+ Hotels
+
+ </button>
+
+ <button class="filter-btn" data-filter="restaurant">
+
+ Restaurants
+
+ </button>
+
+ <button class="filter-btn" data-filter="festival">
+
+ Festivals
+
+ </button>
+
+ </div>
+
+<!--================ MASONRY GALLERY =================-->
+
+<div class="gallery-grid">
+
+<!-- 1 -->
+
+<div class="gallery-item temple">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Mahakaleshwar Temple">
+
+<div class="gallery-overlay">
+
+<h3>Mahakaleshwar Temple</h3>
+
+<p>Jyotirlinga</p>
+
+</div>
+
+</div>
+
+<!-- 2 -->
+
+<div class="gallery-item temple">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Mahakal">
+
+<div class="gallery-overlay">
+
+<h3>Bhasma Aarti</h3>
+
+<p>Morning Ritual</p>
+
+</div>
+
+</div>
+
+<!-- 3 -->
+
+<div class="gallery-item temple">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Kal Bhairav">
+
+<div class="gallery-overlay">
+
+<h3>Kal Bhairav Temple</h3>
+
+<p>Ancient Temple</p>
+
+</div>
+
+</div>
+
+<!-- 4 -->
+
+<div class="gallery-item temple">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Harsiddhi">
+
+<div class="gallery-overlay">
+
+<h3>Harsiddhi Temple</h3>
+
+<p>Shakti Peeth</p>
+
+</div>
+
+</div>
+
+<!-- 5 -->
+
+<div class="gallery-item temple">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Mangalnath">
+
+<div class="gallery-overlay">
+
+<h3>Mangalnath Temple</h3>
+
+<p>Famous Temple</p>
+
+</div>
+
+</div>
+
+<!-- 6 -->
+
+<div class="gallery-item temple">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Ram Ghat">
+
+<div class="gallery-overlay">
+
+<h3>Ram Ghat</h3>
+
+<p>Shipra River</p>
+
+</div>
+
+</div>
+
+<!-- 7 -->
+
+<div class="gallery-item hotel">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Hotel">
+
+<div class="gallery-overlay">
+
+<h3>Luxury Hotel</h3>
+
+<p>5 Star Stay</p>
+
+</div>
+
+</div>
+
+<!-- 8 -->
+
+<div class="gallery-item hotel">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Hotel">
+
+<div class="gallery-overlay">
+
+<h3>Premium Room</h3>
+
+<p>Comfort</p>
+
+</div>
+
+</div>
+
+<!-- 9 -->
+
+<div class="gallery-item hotel">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Hotel">
+
+<div class="gallery-overlay">
+
+<h3>Hotel Lobby</h3>
+
+<p>Luxury</p>
+
+</div>
+
+</div>
+
+<!-- 10 -->
+
+<div class="gallery-item restaurant">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Restaurant">
+
+<div class="gallery-overlay">
+
+<h3>Traditional Food</h3>
+
+<p>Local Cuisine</p>
+
+</div>
+
+</div>
+
+<!-- 11 -->
+
+<div class="gallery-item restaurant">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Restaurant">
+
+<div class="gallery-overlay">
+
+<h3>Family Restaurant</h3>
+
+<p>Dining</p>
+
+</div>
+
+</div>
+
+<!-- 12 -->
+
+<div class="gallery-item festival">
+
+<img src="assets/images/temples/mahakaleshwar.jpeg" alt="Festival">
+
+<div class="gallery-overlay">
+
+<h3>Simhastha Kumbh</h3>
+
+<p>Grand Festival</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ TEMPLE HIGHLIGHTS =================-->
+
+<section class="temple-highlights">
+
+ <div class="container">
+
+ <div class="section-title">
+
+ <span>SPIRITUAL PLACES</span>
+
+ <h2>Most Visited Temples</h2>
+
+ <p>
+ Explore the famous temples that make Ujjain one of India's
+ most sacred pilgrimage destinations.
+ </p>
+
+ </div>
+
+ <div class="highlight-grid">
+
+ <div class="highlight-card">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg" alt="Mahakaleshwar">
+
+ <div class="highlight-content">
+
+ <h3>Mahakaleshwar Temple</h3>
+
+ <p>
+ One of the twelve Jyotirlingas dedicated to Lord Shiva.
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="highlight-card">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg" alt="Harsiddhi">
+
+ <div class="highlight-content">
+
+ <h3>Harsiddhi Temple</h3>
+
+ <p>
+ A famous Shakti Peeth attracting thousands of devotees.
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="highlight-card">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg" alt="Kal Bhairav">
+
+ <div class="highlight-content">
+
+ <h3>Kal Bhairav Temple</h3>
+
+ <p>
+ One of the oldest and most unique temples in Ujjain.
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+
+
+<!--================ FESTIVAL GALLERY =================-->
+
+<section class="festival-gallery">
+
+ <div class="container">
+
+ <div class="section-title">
+
+ <span>FESTIVALS</span>
+
+ <h2>Celebrate Ujjain</h2>
+
+ <p>
+ Experience the vibrant festivals and spiritual celebrations.
+ </p>
+
+ </div>
+
+ <div class="gallery-grid">
+
+ <div class="gallery-item festival">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg" alt="Festival">
+
+ <div class="gallery-overlay">
+
+ <h3>Simhastha Kumbh</h3>
+
+ </div>
+
+ </div>
+
+ <div class="gallery-item festival">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg" alt="Festival">
+
+ <div class="gallery-overlay">
+
+ <h3>Mahashivratri</h3>
+
+ </div>
+
+ </div>
+
+ <div class="gallery-item festival">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg" alt="Festival">
+
+ <div class="gallery-overlay">
+
+ <h3>Deepotsav</h3>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+
+
+<!--================ VIDEO GALLERY =================-->
+
+<section class="video-gallery">
+
+ <div class="container">
+
+ <div class="section-title">
+
+ <span>VIDEOS</span>
+
+ <h2>Travel Videos</h2>
+
+ <p>
+ Watch beautiful moments from Ujjain and nearby attractions.
+ </p>
+
+ </div>
+
+ <div class="video-grid">
+
+ <div class="video-card">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg" alt="Video">
+
+ <div class="play-button">
+
+ <i class="fas fa-play"></i>
+
+ </div>
+
+ <h3>Mahakal Temple Tour</h3>
+
+ </div>
+
+ <div class="video-card">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg" alt="Video">
+
+ <div class="play-button">
+
+ <i class="fas fa-play"></i>
+
+ </div>
+
+ <h3>Explore Ujjain City</h3>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+
+
+<!--================ LOAD MORE =================-->
+
+<section class="load-more-section">
+
+ <div class="container">
+
+ <div class="load-more">
+
+ <button class="btn-primary" id="loadMoreBtn">
+
+ <i class="fas fa-images"></i>
+
+ Load More Photos
+
+ </button>
+
+ </div>
+
+ </div>
+
+</section>
+
+
+
+<!--================ NEWSLETTER =================-->
+
+<section class="newsletter">
+
+ <div class="container">
+
+ <div class="newsletter-box">
+
+ <h2>Never Miss Travel Updates</h2>
+
+ <p>
+
+ Subscribe to receive exclusive hotel deals,
+ festival updates and travel guides.
+
+ </p>
+
+ <form class="newsletter-form">
+
+ <input
+ type="email"
+ placeholder="Enter your email address"
+ required>
+
+ <button
+ type="submit"
+ class="btn-primary">
+
+ Subscribe
+
+ </button>
+
+ </form>
+
+ </div>
+
+ </div>
+
+</section>
+
+
+
+<!--================ FOOTER =================-->
+
+<footer class="footer">
+
+ <div class="container">
+
+ <div class="footer-grid">
+
+ <!-- Company -->
+
+ <div class="footer-column">
+
+ <a href="index.html" class="footer-logo">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ <span>Ujjain Trip Planner</span>
+
+ </a>
+
+ <p>
+
+ Your trusted travel partner for Mahakaleshwar Darshan,
+ hotels, taxis, restaurants and complete pilgrimage
+ planning in Ujjain.
+
+ </p>
+
+ <div class="footer-social">
+
+ <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+ <a href="#"><i class="fab fa-instagram"></i></a>
+
+ <a href="#"><i class="fab fa-youtube"></i></a>
+
+ <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+ <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+ </div>
+
+ </div>
+
+ <!-- Quick Links -->
+
+ <div class="footer-column">
+
+ <h3>Quick Links</h3>
+
+ <ul>
+
+ <li><a href="index.html">Home</a></li>
+
+ <li><a href="hotels.html">Hotels</a></li>
+
+ <li><a href="temples.html">Temples</a></li>
+
+ <li><a href="darshan.html">Darshan</a></li>
+
+ <li><a href="taxi.html">Taxi</a></li>
+
+ 
+
+ </ul>
+
+ </div>
+
+ <!-- Popular Destinations -->
+
+ <div class="footer-column">
+
+ <h3>Popular Places</h3>
+
+ <ul>
+
+ <li><a href="#">Mahakaleshwar Temple</a></li>
+
+ <li><a href="#">Kal Bhairav Temple</a></li>
+
+ <li><a href="#">Harsiddhi Temple</a></li>
+
+ <li><a href="#">Ram Ghat</a></li>
+
+ <li><a href="#">Mangalnath Temple</a></li>
+
+ <li><a href="#">Sandipani Ashram</a></li>
+
+ </ul>
+
+ </div>
+
+ <!-- Contact -->
+
+ <div class="footer-column">
+
+ <h3>Contact Us</h3>
+
+ <ul class="footer-contact">
+
+ <li>
+
+ <i class="fa-solid fa-location-dot"></i>
+
+ Ujjain, Madhya Pradesh, India
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-phone"></i>
+
+ +91 99999 99999
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-envelope"></i>
+
+ shivamtripplanner@gmail.com
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-clock"></i>
+
+ Open 24 × 7
+
+ </li>
+
+ </ul>
+
+ </div>
+
+ </div>
+
+ <!-- Newsletter -->
+
+ <div class="newsletter">
+
+ <div>
+
+ <h3>Subscribe for Travel Updates</h3>
+
+ <p>
+
+ Get offers, festival updates,
+ Mahakal Darshan news and travel tips.
+
+ </p>
+
+ </div>
+
+ <form>
+
+ <input
+ type="email"
+ placeholder="Enter your email"
+ required>
+
+ <button class="primary-btn">
+
+ Subscribe
+
+ </button>
+
+ </form>
+
+ </div>
+
+ <!-- Google Map -->
+
+ <div class="footer-map">
+
+ <iframe
+
+ src="https://www.google.com/maps?q=Mahakaleshwar+Temple+Ujjain&output=embed"
+
+ loading="lazy"
+
+ allowfullscreen>
+
+ </iframe>
+
+ </div>
+
+ <!-- Bottom -->
+
+ <div class="footer-bottom">
+
+ <p>
+
+ © 2026 Ujjain Trip Planner.
+ All Rights Reserved.
+
+ </p>
+
+ <div>
+
+ <a href="#">Privacy Policy</a>
+
+ <a href="#">Terms & Conditions</a>
+
+ <a href="#">Refund Policy</a>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</footer>
+
+
+
+<!--================ LIGHTBOX =================-->
+
+<div class="lightbox" id="lightbox">
+
+ <span class="close-lightbox">&times;</span>
+
+ <img id="lightbox-img" src="" alt="Gallery Image">
+
+</div>
+
+
+
+<!--================ JAVASCRIPT =================-->
+
+<script src="js/app.js"></script>
+<script src="js/main.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/gallery.js"></script>
+
+ <script src="js/config.js"></script>
+ <script src="js/active-link.js"></script>
+ <script src="js/newsletter.js"></script>
+
+ <script>
+ if ("serviceWorker" in navigator) {
+ window.addEventListener("load", () => {
+ navigator.serviceWorker.register("/sw.js")
+ .then(registration => {
+ console.log("ServiceWorker registration successful with scope: ", registration.scope);
+ })
+ .catch(err => {
+ console.log("ServiceWorker registration failed: ", err);
+ });
+ });
+ }
+ </script>
+</body>
+
+</html>

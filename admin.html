@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Admin Dashboard - Ujjain Trip Planner</title>
+ <link rel="stylesheet" href="css/style.css">
+ <link rel="stylesheet" href="css/responsive.css">
+ <style>
+ .admin-container {
+ max-width: 1200px;
+ margin: 50px auto;
+ padding: 20px;
+ background: #fff;
+ border-radius: 10px;
+ box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+ }
+ .admin-header {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ margin-bottom: 30px;
+ border-bottom: 2px solid #f1f1f1;
+ padding-bottom: 10px;
+ }
+ table {
+ width: 100%;
+ border-collapse: collapse;
+ margin-top: 20px;
+ }
+ th, td {
+ padding: 15px;
+ text-align: left;
+ border-bottom: 1px solid #ddd;
+ }
+ th {
+ background-color: #ff9933;
+ color: white;
+ }
+ tr:hover {
+ background-color: #f9f9f9;
+ }
+ .badge {
+ padding: 5px 10px;
+ border-radius: 20px;
+ font-size: 12px;
+ background: #e0f2fe;
+ color: #0284c7;
+ }
+ </style>
+ <link rel="manifest" href="manifest.json">
+ <meta name="theme-color" content="#ff9933">
+ <link rel="apple-touch-icon" href="assets/icons/logo.png">
+</head>
+<body>
+ <div class="admin-container">
+ <div class="admin-header">
+ <h2>Admin Dashboard - Form Submissions</h2>
+ <a href="index.html" class="btn-primary">Back to Website</a>
+ </div>
+ 
+ <table id="submissionsTable">
+ <thead>
+ <tr>
+ <th>Date</th>
+ <th>Name</th>
+ <th>Email</th>
+ <th>Phone</th>
+ <th>Type</th>
+ <th>Message</th>
+ </tr>
+ </thead>
+ <tbody id="submissionsBody">
+ <tr><td colspan="6">Loading...</td></tr>
+ </tbody>
+ </table>
+ </div>
+
+ <script src="js/admin.js"></script>
+
+ <script>
+ if ("serviceWorker" in navigator) {
+ window.addEventListener("load", () => {
+ navigator.serviceWorker.register("/sw.js")
+ .then(registration => {
+ console.log("ServiceWorker registration successful with scope: ", registration.scope);
+ })
+ .catch(err => {
+ console.log("ServiceWorker registration failed: ", err);
+ });
+ });
+ }
+ </script>
+</body>
+</html>
+

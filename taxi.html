@@ -1,0 +1,1884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+ <!-- ==========================================
+ BASIC META TAGS
+ =========================================== -->
+
+ <meta charset="UTF-8">
+
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+ <meta name="viewport"
+ content="width=device-width, initial-scale=1.0">
+
+ <meta name="description"
+ content="Book local, outstation, airport, railway station and temple taxis in Ujjain with Ujjain Trip Planner.">
+
+ <meta name="keywords"
+ content="Ujjain Taxi, Taxi Booking, Mahakal Taxi, Airport Taxi, Cab Booking, Ujjain Trip Planner">
+
+ <meta name="author"
+ content="Ujjain Trip Planner">
+
+ <title>
+ Taxi Booking | Ujjain Trip Planner
+ </title>
+
+ <!-- ==========================================
+ FAVICON
+ =========================================== -->
+
+ <link rel="icon"
+ type="image/png"
+ href="assets/images/temples/mahakaleshwar.jpeg">
+
+ <!-- ==========================================
+ GOOGLE FONTS
+ =========================================== -->
+
+ <link rel="preconnect"
+ href="https://fonts.googleapis.com">
+
+ <link rel="preconnect"
+ href="https://fonts.gstatic.com"
+ crossorigin>
+
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap"
+ rel="stylesheet">
+
+ <!-- ==========================================
+ FONT AWESOME
+ =========================================== -->
+
+ <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+ <!-- ==========================================
+ AOS ANIMATION
+ =========================================== -->
+
+ <link rel="stylesheet"
+ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+ <!-- ==========================================
+ SWIPER CSS
+ =========================================== -->
+
+ <link rel="stylesheet"
+ href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+ <!-- ==========================================
+ CSS FILES
+ =========================================== -->
+
+ <link rel="stylesheet"
+ href="css/style.css">
+
+ <link rel="stylesheet"
+ href="css/responsive.css">
+
+ <link rel="stylesheet"
+ href="css/animations.css">
+
+ <link rel="manifest" href="manifest.json">
+ <meta name="theme-color" content="#ff9933">
+ <link rel="apple-touch-icon" href="assets/icons/logo.png">
+</head>
+
+<body class="taxi-page">
+
+ <!--==========================================================
+ HEADER
+===========================================================-->
+
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <header class="header">
+ <nav class="navbar">
+ <a href="index.html" class="logo">
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+ <span>Ujjain Trip Planner</span>
+ </a>
+ <ul class="nav-links">
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ <div class="menu-toggle" id="menuToggle">
+ <i class="fas fa-bars"></i>
+ </div>
+ </nav>
+ </header>
+
+ <aside class="mobile-menu">
+ <div class="mobile-header">
+ <h2>Menu</h2>
+ <i class="fa-solid fa-xmark close-menu"></i>
+ </div>
+ <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <div class="mobile-buttons">
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ </div>
+ </aside>
+
+ <div class="overlay"></div>
+
+<!-- ======================================================
+ HERO SECTION
+====================================================== -->
+
+<section class="taxi-hero" id="taxi-search">
+
+ <!-- Hero Background -->
+
+ <!-- RESPONSIVE HERO VIDEO -->
+ <video class="hero-video" autoplay muted loop playsinline id="hero-video-element">
+ <source id="hero-video-source" src="" type="video/mp4">
+ </video>
+ <script>
+ (function() {
+ var videoSrc = window.innerWidth <= 768 
+ ? "assets/videos/shotbyanurag_-20260829-0001.mp4" 
+ : "assets/videos/harshfilm.10-20260810-0001.mp4";
+ document.getElementById("hero-video-source").src = videoSrc;
+ var videoElement = document.getElementById("hero-video-element");
+ videoElement.load();
+ })();
+ </script>
+
+ <div class="hero-overlay"></div>
+
+ <div class="hero-shapes">
+
+ <span class="shape-1"></span>
+ <span class="shape-2"></span>
+ <span class="shape-3"></span>
+
+ </div>
+
+ <div class="container">
+
+ <div class="hero-content" data-aos="fade-up">
+
+ <span class="hero-badge">
+
+ 🚖 Trusted Taxi Service in Ujjain
+
+ </span>
+
+ <h1>
+
+ Book Your
+
+ <span>Perfect Ride</span>
+
+ Anytime
+
+ </h1>
+
+ <p>
+
+ Book local taxis, airport transfers, railway pickups,
+ outstation cabs and complete temple tour packages with
+ professional drivers and transparent pricing.
+
+ </p>
+
+ <!-- ==========================================
+ TAXI SEARCH BOX
+ =========================================== -->
+
+ <div class="taxi-search-box">
+
+ <form id="taxiSearchForm">
+
+ <div class="search-grid">
+
+ <!-- Pickup -->
+
+ <div class="search-item">
+
+ <label>
+
+ <i class="fas fa-location-dot"></i>
+
+ Pickup Location
+
+ </label>
+
+ <input type="text"
+ placeholder="Pickup Location"
+ required>
+
+ </div>
+
+ <!-- Destination -->
+
+ <div class="search-item">
+
+ <label>
+
+ <i class="fas fa-map-marker-alt"></i>
+
+ Destination
+
+ </label>
+
+ <input type="text"
+ placeholder="Destination"
+ required>
+
+ </div>
+
+ <!-- Date -->
+
+ <div class="search-item">
+
+ <label>
+
+ <i class="fas fa-calendar-days"></i>
+
+ Date
+
+ </label>
+
+ <input type="date"
+ required>
+
+ </div>
+
+ <!-- Time -->
+
+ <div class="search-item">
+
+ <label>
+
+ <i class="fas fa-clock"></i>
+
+ Pickup Time
+
+ </label>
+
+ <input type="time"
+ required>
+
+ </div>
+
+ <!-- Vehicle -->
+
+ <div class="search-item">
+
+ <label>
+
+ <i class="fas fa-car-side"></i>
+
+ Vehicle
+
+ </label>
+
+ <select required>
+
+ <option value="">Choose Vehicle</option>
+
+ <option>Sedan</option>
+
+ <option>SUV</option>
+
+ <option>Hatchback</option>
+
+ <option>Luxury</option>
+
+ <option>Tempo Traveller</option>
+
+ </select>
+
+ </div>
+
+ <!-- Search Button -->
+
+ <div class="search-btn-box">
+
+ <button class="search-btn"
+ type="submit">
+
+ <i class="fas fa-magnifying-glass"></i>
+
+ Find Taxi
+
+ </button>
+
+ </div>
+
+ </div>
+
+ </form>
+
+ </div>
+
+ <!-- Hero Buttons -->
+
+ <div class="hero-buttons">
+
+ <a href="#taxi-services"
+ class="btn-primary">
+
+ <i class="fas fa-taxi"></i>
+
+ Explore Services
+
+ </a>
+
+ <a href="tel:+91 78282 07972"
+ class="btn-outline">
+
+ <i class="fas fa-phone"></i>
+
+ Call Driver
+
+ </a>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!-- ======================================================
+ QUICK STATS
+====================================================== -->
+
+<section class="hero-stats">
+
+ <div class="container">
+
+ <div class="stats-grid">
+
+ <div class="stat-card"
+ data-aos="fade-up">
+
+ <i class="fas fa-taxi"></i>
+
+ <h2>
+
+ 500+
+
+ </h2>
+
+ <p>
+
+ Verified Taxi Partners
+
+ </p>
+
+ </div>
+
+ <div class="stat-card"
+ data-aos="fade-up"
+ data-aos-delay="100">
+
+ <i class="fas fa-route"></i>
+
+ <h2>
+
+ 1000+
+
+ </h2>
+
+ <p>
+
+ Daily Trips
+
+ </p>
+
+ </div>
+
+ <div class="stat-card"
+ data-aos="fade-up"
+ data-aos-delay="200">
+
+ <i class="fas fa-star"></i>
+
+ <h2>
+
+ 4.9★
+
+ </h2>
+
+ <p>
+
+ Customer Rating
+
+ </p>
+
+ </div>
+
+ <div class="stat-card"
+ data-aos="fade-up"
+ data-aos-delay="300">
+
+ <i class="fas fa-headset"></i>
+
+ <h2>
+
+ 24×7
+
+ </h2>
+
+ <p>
+
+ Customer Support
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!-- ======================================================
+ TAXI CATEGORIES
+====================================================== -->
+
+<section class="taxi-categories" id="taxi-services">
+
+ <div class="container">
+
+ <div class="section-header" data-aos="fade-up">
+
+ <span class="section-badge">
+
+ 🚖 Our Fleet
+
+ </span>
+
+ <h2>
+
+ Choose Your
+
+ <span>Perfect Ride</span>
+
+ </h2>
+
+ <p>
+
+ Select from our premium fleet of well-maintained vehicles
+ suitable for local rides, temple tours, airport transfers,
+ railway pickups, and outstation journeys.
+
+ </p>
+
+ </div>
+
+ <div class="taxi-grid">
+
+ <!-- ================= Sedan ================= -->
+
+ <div class="taxi-card" data-aos="fade-up">
+
+ <div class="taxi-image">
+
+ <img src="assets/images/taxi/sedan.jpg"
+ alt="Sedan Taxi">
+
+ <span class="taxi-badge">
+
+ Most Popular
+
+ </span>
+
+ </div>
+
+ <div class="taxi-content">
+
+ <h3>
+
+ Sedan
+
+ </h3>
+
+ <p>
+
+ Comfortable sedan for city rides, temple visits,
+ railway station and airport transfers.
+
+ </p>
+
+ <div class="taxi-features">
+
+ <span><i class="fas fa-user-group"></i> 4 Passengers</span>
+
+ <span><i class="fas fa-suitcase"></i> 2 Bags</span>
+
+ <span><i class="fas fa-snowflake"></i> AC</span>
+
+ </div>
+
+ <div class="taxi-price">
+
+ <h4>
+
+ ₹14/km
+
+ </h4>
+
+ <span>
+
+ Starting from ₹299
+
+ </span>
+
+ </div>
+
+ <div class="taxi-buttons">
+
+ <a href="https://wa.me/917828207972" target="_blank" class="card-btn">
+
+ Book Now
+
+ </a>
+
+ 
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <!-- ================= Hatchback ================= -->
+
+ <div class="taxi-card"
+ data-aos="fade-up"
+ data-aos-delay="100">
+
+ <div class="taxi-image">
+
+ <img src="assets/images/taxi/hatchback.jpg"
+ alt="Hatchback">
+
+ </div>
+
+ <div class="taxi-content">
+
+ <h3>
+
+ Hatchback
+
+ </h3>
+
+ <p>
+
+ Affordable rides for solo travellers,
+ couples and short-distance journeys.
+
+ </p>
+
+ <div class="taxi-features">
+
+ <span><i class="fas fa-user-group"></i> 4 Passengers</span>
+
+ <span><i class="fas fa-suitcase"></i> 2 Bags</span>
+
+ <span><i class="fas fa-snowflake"></i> AC</span>
+
+ </div>
+
+ <div class="taxi-price">
+
+ <h4>
+
+ ₹11/km
+
+ </h4>
+
+ <span>
+
+ Starting from ₹199
+
+ </span>
+
+ </div>
+
+ <div class="taxi-buttons">
+
+ <a href="https://wa.me/917828207972" target="_blank" class="card-btn">
+
+ Book Now
+
+ </a>
+
+ 
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <!-- ================= SUV ================= -->
+
+ <div class="taxi-card"
+ data-aos="fade-up"
+ data-aos-delay="200">
+
+ <div class="taxi-image">
+
+ <img src="assets/images/taxi/suv.jpg"
+ alt="SUV">
+
+ <span class="taxi-badge premium">
+
+ Family Choice
+
+ </span>
+
+ </div>
+
+ <div class="taxi-content">
+
+ <h3>
+
+ SUV
+
+ </h3>
+
+ <p>
+
+ Spacious vehicle for families,
+ groups and long-distance travel.
+
+ </p>
+
+ <div class="taxi-features">
+
+ <span><i class="fas fa-user-group"></i> 6 Passengers</span>
+
+ <span><i class="fas fa-suitcase"></i> 4 Bags</span>
+
+ <span><i class="fas fa-snowflake"></i> Premium AC</span>
+
+ </div>
+
+ <div class="taxi-price">
+
+ <h4>
+
+ ₹18/km
+
+ </h4>
+
+ <span>
+
+ Starting from ₹499
+
+ </span>
+
+ </div>
+
+ <div class="taxi-buttons">
+
+ <a href="https://wa.me/917828207972" target="_blank" class="card-btn">
+
+ Book Now
+
+ </a>
+
+ 
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <!-- ================= Luxury ================= -->
+
+ <div class="taxi-card"
+ data-aos="fade-up"
+ data-aos-delay="300">
+
+ <div class="taxi-image">
+
+ <img src="assets/images/taxi/luxury.jpg"
+ alt="Luxury Taxi">
+
+ <span class="taxi-badge luxury">
+
+ 
+
+ </span>
+
+ </div>
+
+ <div class="taxi-content">
+
+ <h3>
+
+ Luxury Car
+
+ </h3>
+
+ <p>
+
+ Premium chauffeur-driven cars for guests,
+ weddings, business meetings and luxury tours.
+
+ </p>
+
+ <div class="taxi-features">
+
+ <span><i class="fas fa-user-group"></i> 4 Passengers</span>
+
+ <span><i class="fas fa-wifi"></i> Wi-Fi</span>
+
+ <span><i class="fas fa-bottle-water"></i> Complimentary Water</span>
+
+ </div>
+
+ <div class="taxi-price">
+
+ <h4>
+
+ ₹30/km
+
+ </h4>
+
+ <span>
+
+ Starting from ₹999
+
+ </span>
+
+ </div>
+
+ <div class="taxi-buttons">
+
+ <a href="https://wa.me/917828207972" target="_blank" class="card-btn">
+
+ Book Now
+
+ </a>
+
+ 
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <!-- ================= Tempo Traveller ================= -->
+
+ <div class="taxi-card featured"
+ data-aos="fade-up"
+ data-aos-delay="400">
+
+ <div class="taxi-image">
+
+ <img src="assets/images/taxi/tempo.jpg"
+ alt="Tempo Traveller">
+
+ <span class="taxi-badge group">
+
+ Group Tour
+
+ </span>
+
+ </div>
+
+ <div class="taxi-content">
+
+ <h3>
+
+ Tempo Traveller
+
+ </h3>
+
+ <p>
+
+ Best choice for pilgrimage groups,
+ family tours and corporate travel.
+
+ </p>
+
+ <div class="taxi-features">
+
+ <span><i class="fas fa-user-group"></i> 12–17 Passengers</span>
+
+ <span><i class="fas fa-suitcase"></i> Large Luggage</span>
+
+ <span><i class="fas fa-snowflake"></i> Deluxe AC</span>
+
+ </div>
+
+ <div class="taxi-price">
+
+ <h4>
+
+ ₹35/km
+
+ </h4>
+
+ <span>
+
+ Starting from ₹1999
+
+ </span>
+
+ </div>
+
+ <div class="taxi-buttons">
+
+ <a href="https://wa.me/917828207972" target="_blank" class="card-btn">
+
+ Book Now
+
+ </a>
+
+ 
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!-- ======================================================
+ PROFESSIONAL DRIVERS
+====================================================== -->
+
+<section class="professional-drivers">
+
+ <div class="container">
+
+ <div class="section-header" data-aos="fade-up">
+
+ <span class="section-badge">
+ 👨‍✈️ Professional Drivers
+ </span>
+
+ <h2>
+ Meet Our
+ <span>Verified Drivers</span>
+ </h2>
+
+ <p>
+ All drivers are police verified, professionally trained,
+ experienced and available 24×7 for local and outstation travel.
+ </p>
+
+ </div>
+
+ <div class="driver-grid">
+
+ <!-- Driver 1 -->
+
+ <div class="driver-card" data-aos="fade-up">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Driver">
+
+ <h3>Ramesh Sharma</h3>
+
+ <span class="driver-role">
+
+ Senior Driver
+
+ </span>
+
+ <div class="driver-rating">
+
+ ★★★★★
+
+ <span>4.9 (560)</span>
+
+ </div>
+
+ <ul>
+
+ <li><i class="fas fa-check-circle"></i> 10+ Years Experience</li>
+
+ <li><i class="fas fa-language"></i> Hindi & English</li>
+
+ <li><i class="fas fa-shield-halved"></i> Police Verified</li>
+
+ </ul>
+
+ <a href="#" class="btn-primary">
+
+ Book Driver
+
+ </a>
+
+ </div>
+
+ <!-- Driver 2 -->
+
+ <div class="driver-card"
+ data-aos="fade-up"
+ data-aos-delay="100">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Driver">
+
+ <h3>Vikram Patel</h3>
+
+ <span class="driver-role">
+
+ Temple Tour Expert
+
+ </span>
+
+ <div class="driver-rating">
+
+ ★★★★★
+
+ <span>4.8 (420)</span>
+
+ </div>
+
+ <ul>
+
+ <li><i class="fas fa-check-circle"></i> Mahakal Specialist</li>
+
+ <li><i class="fas fa-route"></i> Outstation Expert</li>
+
+ <li><i class="fas fa-headset"></i> 24×7 Support</li>
+
+ </ul>
+
+ <a href="#" class="btn-primary">
+
+ Book Driver
+
+ </a>
+
+ </div>
+
+ <!-- Driver 3 -->
+
+ <div class="driver-card"
+ data-aos="fade-up"
+ data-aos-delay="200">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Driver">
+
+ <h3>Ajay Singh</h3>
+
+ <span class="driver-role">
+
+ Airport Specialist
+
+ </span>
+
+ <div class="driver-rating">
+
+ ★★★★★
+
+ <span>4.9 (615)</span>
+
+ </div>
+
+ <ul>
+
+ <li><i class="fas fa-plane"></i> Airport Pickup</li>
+
+ <li><i class="fas fa-clock"></i> Always On Time</li>
+
+ <li><i class="fas fa-car"></i> Luxury Fleet</li>
+
+ </ul>
+
+ <a href="#" class="btn-primary">
+
+ Book Driver
+
+ </a>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!-- ======================================================
+ LIVE FARE CALCULATOR
+====================================================== -->
+
+
+
+<!-- ======================================================
+ POPULAR ROUTES
+====================================================== -->
+
+
+
+<!-- ======================================================
+ TEMPLE TOUR PACKAGES
+====================================================== -->
+
+<section class="temple-tour-packages">
+
+ <div class="container">
+
+ <div class="section-header">
+
+ <span class="section-badge">
+
+ 🛕 Temple Tours
+
+ </span>
+
+ <h2>
+
+ Spiritual
+ <span>Taxi Packages</span>
+
+ </h2>
+
+ </div>
+
+ <div class="package-grid">
+
+ <div class="package-card">
+
+ <h3>
+
+ Mahakal Darshan
+
+ </h3>
+
+ <p>
+
+ Mahakaleshwar Temple +
+ Kal Bhairav +
+ Harsiddhi +
+ Mangalnath
+
+ </p>
+
+ <h4>
+
+ 
+
+ </h4>
+
+ <a href="#"
+ class="btn-primary">
+
+ Book Package
+
+ </a>
+
+ </div>
+
+ <div class="package-card">
+
+ <h3>
+
+ Ujjain Full Day Tour
+
+ </h3>
+
+ <p>
+
+ Visit 10+ Famous Temples &
+ Tourist Attractions
+
+ </p>
+
+ <h4>
+
+ 
+
+ </h4>
+
+ <a href="#"
+ class="btn-primary">
+
+ Book Package
+
+ </a>
+
+ </div>
+
+ <div class="package-card">
+
+ <h3>
+
+ Ujjain + Omkareshwar
+
+ </h3>
+
+ <p>
+
+ Complete Spiritual Tour
+ with Comfortable Taxi
+
+ </p>
+
+ <h4>
+
+ 
+
+ </h4>
+
+ <a href="#"
+ class="btn-primary">
+
+ Book Package
+
+ </a>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!-- ======================================================
+ WHY CHOOSE US
+====================================================== -->
+
+<section class="why-choose-taxi">
+
+ <div class="container">
+
+ <div class="section-header" data-aos="fade-up">
+
+ <span class="section-badge">
+
+ ⭐ Why Choose Us
+
+ </span>
+
+ <h2>
+
+ Why Travelers
+
+ <span>Love Our Taxi Service</span>
+
+ </h2>
+
+ <p>
+
+ We provide safe, affordable and comfortable taxi services
+ with experienced drivers for local sightseeing, temple tours,
+ airport transfers and outstation journeys.
+
+ </p>
+
+ </div>
+
+ <div class="features-grid">
+
+ <div class="feature-card" data-aos="fade-up">
+
+ <i class="fas fa-user-shield"></i>
+
+ <h3>Verified Drivers</h3>
+
+ <p>
+
+ Police verified, trained and experienced drivers
+ ensuring complete safety.
+
+ </p>
+
+ </div>
+
+ <div class="feature-card"
+ data-aos="fade-up"
+ data-aos-delay="100">
+
+ <i class="fas fa-wallet"></i>
+
+ <h3>Transparent Pricing</h3>
+
+ <p>
+
+ No hidden charges. Fixed and affordable prices
+ for every journey.
+
+ </p>
+
+ </div>
+
+ <div class="feature-card"
+ data-aos="fade-up"
+ data-aos-delay="200">
+
+ <i class="fas fa-headset"></i>
+
+ <h3>24×7 Support</h3>
+
+ <p>
+
+ Dedicated customer support available anytime
+ during your trip.
+
+ </p>
+
+ </div>
+
+ <div class="feature-card"
+ data-aos="fade-up"
+ data-aos-delay="300">
+
+ <i class="fas fa-route"></i>
+
+ <h3>Temple Tour Experts</h3>
+
+ <p>
+
+ Local drivers with excellent knowledge of
+ Mahakal and nearby temples.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!-- ======================================================
+ CUSTOMER TESTIMONIALS
+====================================================== -->
+
+<section class="taxi-testimonials">
+
+ <div class="container">
+
+ <div class="section-header">
+
+ <span class="section-badge">
+
+ ❤️ Happy Travelers
+
+ </span>
+
+ <h2>
+
+ What Our
+
+ <span>Customers Say</span>
+
+ </h2>
+
+ </div>
+
+ <div class="testimonial-grid">
+
+ <div class="testimonial-card"
+ data-aos="fade-up">
+
+ <div class="stars">
+
+ ★★★★★
+
+ </div>
+
+ <p>
+
+ Excellent taxi service. Driver arrived on time,
+ vehicle was clean and the Mahakal Darshan trip
+ was very comfortable.
+
+ </p>
+
+ <div class="testimonial-user">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Customer">
+
+ <div>
+
+ <h4>Rahul Sharma</h4>
+
+ <span>Delhi</span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <div class="testimonial-card"
+ data-aos="fade-up"
+ data-aos-delay="150">
+
+ <div class="stars">
+
+ ★★★★★
+
+ </div>
+
+ <p>
+
+ Best experience in Ujjain.
+ Transparent pricing and very polite driver.
+ Highly recommended.
+
+ </p>
+
+ <div class="testimonial-user">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Customer">
+
+ <div>
+
+ <h4>Priya Patel</h4>
+
+ <span>Ahmedabad</span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ <div class="testimonial-card"
+ data-aos="fade-up"
+ data-aos-delay="300">
+
+ <div class="stars">
+
+ ★★★★★
+
+ </div>
+
+ <p>
+
+ Airport pickup was smooth and hassle-free.
+ Booking process was very easy.
+
+ </p>
+
+ <div class="testimonial-user">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Customer">
+
+ <div>
+
+ <h4>Amit Verma</h4>
+
+ <span>Mumbai</span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!-- ======================================================
+ FAQ
+====================================================== -->
+
+<section class="taxi-faq">
+
+ <div class="container">
+
+ <div class="section-header">
+
+ <span class="section-badge">
+
+ ❓ Frequently Asked Questions
+
+ </span>
+
+ <h2>
+
+ Taxi Booking
+
+ <span>FAQs</span>
+
+ </h2>
+
+ </div>
+
+ <div class="faq-container">
+
+ <div class="faq-item">
+
+ <button class="faq-question">
+
+ Can I book a taxi for Mahakal Darshan?
+
+ <i class="fas fa-plus"></i>
+
+ </button>
+
+ <div class="faq-answer">
+
+ <p>
+
+ Yes. You can book taxis for Mahakal Darshan,
+ temple tours and nearby attractions.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="faq-item">
+
+ <button class="faq-question">
+
+ Are airport transfers available?
+
+ <i class="fas fa-plus"></i>
+
+ </button>
+
+ <div class="faq-answer">
+
+ <p>
+
+ Yes. We provide airport pickup and drop services
+ from Indore Airport 24×7.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="faq-item">
+
+ <button class="faq-question">
+
+ Can I hire a taxi for a full day?
+
+ <i class="fas fa-plus"></i>
+
+ </button>
+
+ <div class="faq-answer">
+
+ <p>
+
+ Yes. Full-day sightseeing and temple tour packages
+ are available.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ <div class="faq-item">
+
+ <button class="faq-question">
+
+ Do you provide outstation taxis?
+
+ <i class="fas fa-plus"></i>
+
+ </button>
+
+ <div class="faq-answer">
+
+ <p>
+
+ Yes. Outstation taxis are available for
+ Omkareshwar, Indore, Dewas and nearby destinations.
+
+ </p>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!-- ======================================================
+ NEWSLETTER
+====================================================== -->
+
+<section class="newsletter-section">
+
+ <div class="container">
+
+ <div class="newsletter-box">
+
+ <div class="newsletter-content">
+
+ <span>
+
+ 🚖 Travel Updates
+
+ </span>
+
+ <h2>
+
+ Subscribe For Taxi Offers
+
+ </h2>
+
+ <p>
+
+ Get exclusive discounts,
+ festival offers and travel updates
+ directly in your inbox.
+
+ </p>
+
+ </div>
+
+ <form class="newsletter-form">
+
+ <input type="email"
+ placeholder="Enter your email address"
+ required>
+
+ <button type="submit">
+
+ Subscribe
+
+ </button>
+
+ </form>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--==========================================================
+ LUXURY FOOTER
+===========================================================-->
+
+<footer class="footer">
+
+ <div class="container">
+
+ <div class="footer-grid">
+
+ <!-- Company -->
+
+ <div class="footer-column">
+
+ <a href="index.html" class="footer-logo">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ <span>Ujjain Trip Planner</span>
+
+ </a>
+
+ <p>
+
+ Your trusted travel partner for Mahakaleshwar Darshan,
+ hotels, taxis, restaurants and complete pilgrimage
+ planning in Ujjain.
+
+ </p>
+
+ <div class="footer-social">
+
+ <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+ <a href="#"><i class="fab fa-instagram"></i></a>
+
+ <a href="#"><i class="fab fa-youtube"></i></a>
+
+ <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+ <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+ </div>
+
+ </div>
+
+ <!-- Quick Links -->
+
+ <div class="footer-column">
+
+ <h3>Quick Links</h3>
+
+ <ul>
+
+ <li><a href="index.html">Home</a></li>
+
+ <li><a href="hotels.html">Hotels</a></li>
+
+ <li><a href="temples.html">Temples</a></li>
+
+ <li><a href="darshan.html">Darshan</a></li>
+
+ <li><a href="taxi.html">Taxi</a></li>
+
+ 
+
+ </ul>
+
+ </div>
+
+ <!-- Popular Destinations -->
+
+ <div class="footer-column">
+
+ <h3>Popular Places</h3>
+
+ <ul>
+
+ <li><a href="#">Mahakaleshwar Temple</a></li>
+
+ <li><a href="#">Kal Bhairav Temple</a></li>
+
+ <li><a href="#">Harsiddhi Temple</a></li>
+
+ <li><a href="#">Ram Ghat</a></li>
+
+ <li><a href="#">Mangalnath Temple</a></li>
+
+ <li><a href="#">Sandipani Ashram</a></li>
+
+ </ul>
+
+ </div>
+
+ <!-- Contact -->
+
+ <div class="footer-column">
+
+ <h3>Contact Us</h3>
+
+ <ul class="footer-contact">
+
+ <li>
+
+ <i class="fa-solid fa-location-dot"></i>
+
+ Ujjain, Madhya Pradesh, India
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-phone"></i>
+
+ +91 99999 99999
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-envelope"></i>
+
+ shivamtripplanner@gmail.com
+
+ </li>
+
+ <li>
+
+ <i class="fa-solid fa-clock"></i>
+
+ Open 24 × 7
+
+ </li>
+
+ </ul>
+
+ </div>
+
+ </div>
+
+ <!-- Newsletter -->
+
+ <div class="newsletter">
+
+ <div>
+
+ <h3>Subscribe for Travel Updates</h3>
+
+ <p>
+
+ Get offers, festival updates,
+ Mahakal Darshan news and travel tips.
+
+ </p>
+
+ </div>
+
+ <form>
+
+ <input
+ type="email"
+ placeholder="Enter your email"
+ required>
+
+ <button class="primary-btn">
+
+ Subscribe
+
+ </button>
+
+ </form>
+
+ </div>
+
+ <!-- Google Map -->
+
+ <div class="footer-map">
+
+ <iframe
+
+ src="https://www.google.com/maps?q=Mahakaleshwar+Temple+Ujjain&output=embed"
+
+ loading="lazy"
+
+ allowfullscreen>
+
+ </iframe>
+
+ </div>
+
+ <!-- Bottom -->
+
+ <div class="footer-bottom">
+
+ <p>
+
+ © 2026 Ujjain Trip Planner.
+ All Rights Reserved.
+
+ </p>
+
+ <div>
+
+ <a href="#">Privacy Policy</a>
+
+ <a href="#">Terms & Conditions</a>
+
+ <a href="#">Refund Policy</a>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</footer>
+
+<!--==========================================================
+ BACK TO TOP
+===========================================================-->
+
+<button id="backToTop"
+ class="back-to-top"
+ aria-label="Back To Top">
+
+ <i class="fas fa-arrow-up"></i>
+
+</button>
+
+<!--==========================================================
+ PAGE LOADER
+===========================================================-->
+
+
+
+<!--==========================================================
+ JAVASCRIPT LIBRARIES
+===========================================================-->
+
+<!-- GSAP -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
+
+<!-- AOS -->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Swiper -->
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!--==========================================================
+ PROJECT JAVASCRIPT FILES
+===========================================================-->
+
+<script src="js/app.js"></script>
+
+<script src="js/taxi.js"></script>
+
+ <script src="js/config.js"></script>
+ <script src="js/active-link.js"></script>
+ <script src="js/newsletter.js"></script>
+
+ <script>
+ if ("serviceWorker" in navigator) {
+ window.addEventListener("load", () => {
+ navigator.serviceWorker.register("/sw.js")
+ .then(registration => {
+ console.log("ServiceWorker registration successful with scope: ", registration.scope);
+ })
+ .catch(err => {
+ console.log("ServiceWorker registration failed: ", err);
+ });
+ });
+ }
+ </script>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@ujjaintripplanner.com",
+      "phone": "0000000000",
+      "password": "$2a$10$TLlZI.G.KCJIpbIv9ty/oe81da5u4pFHWq/vfMyOqEs85QWWxEapy"
+    }
+  ],
+  "hotels": [
+    {
+      "id": 1,
+      "name": "Hotel Abika Elite",
+      "location": "Nanakheda, Ujjain",
+      "distance": 3,
+      "price": 3200,
+      "rating": 4.7,
+      "reviews": 1245,
+      "category": "4 Star",
+      "image": "assets/WhatsApp Image 2026-08-04 at 5.09.49 PM.jpeg",
+      "amenities": "[\"wifi\",\"restaurant\",\"parking\"]"
+    },
+    {
+      "id": 2,
+      "name": "Hotel Mittal Paradise",
+      "location": "Mahakal Road",
+      "distance": 1,
+      "price": 2400,
+      "rating": 4.5,
+      "reviews": 987,
+      "category": "3 Star",
+      "image": "assets/WhatsApp Image 2026-08-04 at 5.09.50 PM (1).jpeg",
+      "amenities": "[\"wifi\",\"restaurant\",\"parking\"]"
+    },
+    {
+      "id": 3,
+      "name": "Anjushree Hotel",
+      "location": "Indore Road",
+      "distance": 6,
+      "price": 4800,
+      "rating": 4.8,
+      "reviews": 2100,
+      "category": "5 Star",
+      "image": "assets/WhatsApp Image 2026-08-04 at 5.12.35 PM.jpeg",
+      "amenities": "[\"wifi\",\"pool\",\"restaurant\"]"
+    },
+    {
+      "id": 4,
+      "name": "Hotel Imperial",
+      "location": "Freeganj",
+      "distance": 2,
+      "price": 1800,
+      "rating": 4.2,
+      "reviews": 640,
+      "category": "Budget",
+      "image": "assets/WhatsApp Image 2026-08-04 at 5.12.36 PM.jpeg",
+      "amenities": "[\"wifi\",\"parking\"]"
+    }
+  ],
+  "bookings": []
+}

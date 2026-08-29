@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+ <!--=========================================================
+ META TAGS
+ ==========================================================-->
+
+ <meta charset="UTF-8">
+
+ <meta http-equiv="X-UA-Compatible"
+ content="IE=edge">
+
+ <meta name="viewport"
+ content="width=device-width, initial-scale=1.0">
+
+ <meta name="description"
+ content="User Dashboard - Ujjain Trip Planner">
+
+ <meta name="keywords"
+ content="Ujjain, Dashboard, Hotel Booking, Darshan, Taxi, Restaurants">
+
+ <meta name="author"
+ content="Ujjain Trip Planner">
+
+ <meta name="theme-color"
+ content="#FF9800">
+
+ <title>
+
+ Dashboard | Ujjain Trip Planner
+
+ </title>
+
+ <!--=========================================================
+ FAVICON
+ ==========================================================-->
+
+ <link rel="icon"
+ href="assets/images/temples/mahakaleshwar.jpeg">
+
+ <!--=========================================================
+ GOOGLE FONTS
+ ==========================================================-->
+
+ <link rel="preconnect"
+ href="https://fonts.googleapis.com">
+
+ <link rel="preconnect"
+ href="https://fonts.gstatic.com"
+ crossorigin>
+
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap"
+ rel="stylesheet">
+
+ <!--=========================================================
+ FONT AWESOME
+ ==========================================================-->
+
+ <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+ <!--=========================================================
+ AOS
+ ==========================================================-->
+
+ <link rel="stylesheet"
+ href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+ <!--=========================================================
+ CHART.JS
+ ==========================================================-->
+
+ <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+ <!--=========================================================
+ CSS FILES
+ ==========================================================-->
+
+ <link rel="stylesheet"
+ href="css/style.css">
+
+ <link rel="stylesheet"
+ href="css/responsive.css">
+
+ <link rel="stylesheet"
+ href="css/animations.css">
+
+ <link rel="stylesheet"
+ href="css/dashboard.css">
+
+ <link rel="manifest" href="manifest.json">
+ <meta name="theme-color" content="#ff9933">
+ <link rel="apple-touch-icon" href="assets/icons/logo.png">
+</head>
+
+<body class="dashboard-page">
+
+<!--=========================================================
+ PAGE LOADER
+==========================================================-->
+
+
+
+<!--=========================================================
+ SIDEBAR
+==========================================================-->
+
+<aside class="sidebar">
+
+ <div class="logo">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Logo">
+
+ <h2>
+
+ Ujjain Trip Planner
+
+ </h2>
+
+ </div>
+
+ <ul class="sidebar-menu">
+
+ <li class="active">
+
+ <a href="#overview">
+
+ <i class="fas fa-house"></i>
+
+ Dashboard
+
+ </a>
+
+ </li>
+
+ <li>
+
+ <a href="#bookings">
+
+ <i class="fas fa-calendar-check"></i>
+
+ My Bookings
+
+ </a>
+
+ </li>
+
+ <li>
+
+ <a href="#hotels">
+
+ <i class="fas fa-hotel"></i>
+
+ Hotels
+
+ </a>
+
+ </li>
+
+ <li>
+
+ <a href="#">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ Darshan
+
+ </a>
+
+ </li>
+
+ <li>
+
+ <a href="#restaurants">
+
+ <i class="fas fa-utensils"></i>
+
+ Restaurants
+
+ </a>
+
+ </li>
+
+ <li>
+
+ <a href="#taxi">
+
+ <i class="fas fa-taxi"></i>
+
+ Taxi
+
+ </a>
+
+ </li>
+
+ <li>
+
+ <a href="#planner">
+
+ <i class="fas fa-robot"></i>
+
+ AI Planner
+
+ </a>
+
+ </li>
+
+ <li>
+
+ <a href="#calculator">
+
+ <i class="fas fa-wallet"></i>
+
+ Budget
+
+ </a>
+
+ </li>
+
+ <li>
+
+ <a href="index.html">
+
+ <i class="fas fa-right-from-bracket"></i>
+
+ Logout
+
+ </a>
+
+ </li>
+
+ </ul>
+
+</aside>
+
+<!--=========================================================
+ MAIN CONTENT
+==========================================================-->
+
+<div class="dashboard-content">
+
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <!-- =========================================
+ HEADER
+ ========================================== -->
+ <header class="header">
+ <nav class="navbar">
+ <a href="index.html" class="logo">
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+ <span>Ujjain Trip Planner</span>
+ </a>
+ <ul class="nav-links">
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ <div class="menu-toggle" id="menuToggle">
+ <i class="fas fa-bars"></i>
+ </div>
+ </nav>
+ </header>
+
+ <aside class="mobile-menu">
+ <div class="mobile-header">
+ <h2>Menu</h2>
+ <i class="fa-solid fa-xmark close-menu"></i>
+ </div>
+ <ul>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="hotels.html">Hotels</a></li>
+ <li><a href="temples.html">Temples</a></li>
+ <li><a href="darshan.html">Darshan</a></li>
+ <li><a href="restaurants.html">Restaurants</a></li>
+ <li><a href="taxi.html">Taxi</a></li>
+ 
+ 
+ <li><a href="gallery.html">Gallery</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ <div class="mobile-buttons">
+ <a href="https://wa.me/917828207972" target="_blank" class="btn-primary whatsapp-chat-btn"><i class="fab fa-whatsapp"></i> Chat</a>
+ </div>
+ </aside>
+
+ <div class="overlay"></div>
+
+<!--=========================================================
+ DASHBOARD STARTS HERE
+==========================================================-->
+
+<main class="dashboard-main">
+
+ <!--=========================================================
+ OVERVIEW CARDS
+==========================================================-->
+
+<section id="overview"
+ class="dashboard-overview">
+
+ <div class="overview-grid">
+
+ <!-- Total Bookings -->
+
+ <div class="overview-card glass-card"
+ data-aos="fade-up">
+
+ <div class="card-icon hotel">
+
+ <i class="fas fa-calendar-check"></i>
+
+ </div>
+
+ <div class="card-content">
+
+ <h5>Total Bookings</h5>
+
+ <h2 id="totalBookings">12</h2>
+
+ <span class="positive">
+
+ <i class="fas fa-arrow-trend-up"></i>
+
+ +18% This Month
+
+ </span>
+
+ </div>
+
+ </div>
+
+ <!-- Hotels -->
+
+ <div class="overview-card glass-card"
+ data-aos="fade-up"
+ data-aos-delay="100">
+
+ <div class="card-icon hotel">
+
+ <i class="fas fa-hotel"></i>
+
+ </div>
+
+ <div class="card-content">
+
+ <h5>Hotel Bookings</h5>
+
+ <h2 id="hotelBookings">5</h2>
+
+ <span>
+
+ Premium Hotels
+
+ </span>
+
+ </div>
+
+ </div>
+
+ <!-- -->
+
+ <div class="overview-card glass-card"
+ data-aos="fade-up"
+ data-aos-delay="200">
+
+ <div class="card-icon temple">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ </div>
+
+ <div class="card-content">
+
+ <h5>Darshan</h5>
+
+ <h2 id="Darshan Bookings">3</h2>
+
+ <span>
+
+ Confirmed
+
+ </span>
+
+ </div>
+
+ </div>
+
+ <!-- Budget -->
+
+ <div class="overview-card glass-card"
+ data-aos="fade-up"
+ data-aos-delay="300">
+
+ <div class="card-icon budget">
+
+ <i class="fas fa-wallet"></i>
+
+ </div>
+
+ <div class="card-content">
+
+ <h5>Total Spending</h5>
+
+ <h2 id="totalExpense">
+
+ ₹18,650
+
+ </h2>
+
+ <span>
+
+ Current Trip
+
+ </span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ BOOKING STATISTICS
+==========================================================-->
+
+<section class="statistics-section">
+
+ <div class="dashboard-grid">
+
+ <!-- Booking Chart -->
+
+ <div class="statistics-card glass-card"
+ data-aos="fade-right">
+
+ <div class="card-header">
+
+ <h3>
+
+ Booking Analytics
+
+ </h3>
+
+ <button>
+
+ This Month
+
+ </button>
+
+ </div>
+
+ <canvas id="bookingChart"
+ height="280">
+
+ </canvas>
+
+ </div>
+
+ <!-- Booking Progress -->
+
+ <div class="statistics-card glass-card"
+ data-aos="fade-left">
+
+ <div class="card-header">
+
+ <h3>
+
+ Booking Summary
+
+ </h3>
+
+ </div>
+
+ <div class="progress-item">
+
+ <span>Hotels</span>
+
+ <div class="progress">
+
+ <div class="progress-bar hotel-progress"
+ style="width:80%">
+
+ </div>
+
+ </div>
+
+ <strong>80%</strong>
+
+ </div>
+
+ <div class="progress-item">
+
+ <span>Darshan</span>
+
+ <div class="progress">
+
+ <div class="progress-bar -progress"
+ style="width:60%">
+
+ </div>
+
+ </div>
+
+ <strong>60%</strong>
+
+ </div>
+
+ <div class="progress-item">
+
+ <span>Taxi</span>
+
+ <div class="progress">
+
+ <div class="progress-bar taxi-progress"
+ style="width:75%">
+
+ </div>
+
+ </div>
+
+ <strong>75%</strong>
+
+ </div>
+
+ <div class="progress-item">
+
+ <span>Restaurants</span>
+
+ <div class="progress">
+
+ <div class="progress-bar restaurant-progress"
+ style="width:55%">
+
+ </div>
+
+ </div>
+
+ <strong>55%</strong>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ RECENT ACTIVITY
+==========================================================-->
+
+<section class="recent-activity">
+
+ <div class="glass-card"
+ data-aos="fade-up">
+
+ <div class="card-header">
+
+ <h3>
+
+ Recent Activity
+
+ </h3>
+
+ <a href="#">
+
+ View All
+
+ </a>
+
+ </div>
+
+ <div class="activity-list">
+
+ <div class="activity-item">
+
+ <div class="activity-icon">
+
+ <i class="fas fa-hotel"></i>
+
+ </div>
+
+ <div class="activity-content">
+
+ <h4>
+
+ Hotel Booked Successfully
+
+ </h4>
+
+ <p>
+
+ Hotel Imperial Grand • Ujjain
+
+ </p>
+
+ </div>
+
+ <span>
+
+ Today
+
+ </span>
+
+ </div>
+
+ <div class="activity-item">
+
+ <div class="activity-icon">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ </div>
+
+ <div class="activity-content">
+
+ <h4>
+
+ Darshan Confirmed
+
+ </h4>
+
+ <p>
+
+ Mahakaleshwar Temple
+
+ </p>
+
+ </div>
+
+ <span>
+
+ Yesterday
+
+ </span>
+
+ </div>
+
+ <div class="activity-item">
+
+ <div class="activity-icon">
+
+ <i class="fas fa-taxi"></i>
+
+ </div>
+
+ <div class="activity-content">
+
+ <h4>
+
+ Taxi Reserved
+
+ </h4>
+
+ <p>
+
+ Railway Station → Hotel
+
+ </p>
+
+ </div>
+
+ <span>
+
+ 2 Days Ago
+
+ </span>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ EXPENSE SUMMARY
+==========================================================-->
+
+<section class="expense-summary">
+
+ <div class="section-title">
+
+ <h2>
+
+ Trip Expense Summary
+
+ </h2>
+
+ </div>
+
+ <div class="expense-grid">
+
+ <div class="expense-card glass-card">
+
+ <i class="fas fa-hotel"></i>
+
+ <h4>
+
+ Hotels
+
+ </h4>
+
+ <h2>
+
+ ₹8,500
+
+ </h2>
+
+ </div>
+
+ <div class="expense-card glass-card">
+
+ <i class="fas fa-utensils"></i>
+
+ <h4>
+
+ Food
+
+ </h4>
+
+ <h2>
+
+ ₹2,400
+
+ </h2>
+
+ </div>
+
+ <div class="expense-card glass-card">
+
+ <i class="fas fa-taxi"></i>
+
+ <h4>
+
+ Taxi
+
+ </h4>
+
+ <h2>
+
+ ₹3,100
+
+ </h2>
+
+ </div>
+
+ <div class="expense-card glass-card">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ <h4>
+
+ Darshan
+
+ </h4>
+
+ <h2>
+
+ ₹2,000
+
+ </h2>
+
+ </div>
+
+ <div class="expense-card glass-card">
+
+ <i class="fas fa-bag-shopping"></i>
+
+ <h4>
+
+ Shopping
+
+ </h4>
+
+ <h2>
+
+ ₹1,250
+
+ </h2>
+
+ </div>
+
+ <div class="expense-card glass-card total">
+
+ <i class="fas fa-wallet"></i>
+
+ <h4>
+
+ Grand Total
+
+ </h4>
+
+ <h2>
+
+ ₹17,250
+
+ </h2>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ UPCOMING BOOKINGS SECTION
+==========================================================-->
+
+<section id="bookings"
+ class="dashboard-section">
+
+ <div class="section-header">
+
+ <div>
+
+ <span class="section-tag">
+
+ Upcoming Journey
+
+ </span>
+
+ <h2>
+
+ My Upcoming Bookings
+
+ </h2>
+
+ </div>
+
+ <button class="primary-btn">
+
+ <i class="fas fa-plus"></i>
+
+ New Booking
+
+ </button>
+
+ </div>
+
+ <div class="booking-timeline">
+
+ <!-- Booking 1 -->
+
+ <div class="timeline-card glass-card"
+ data-aos="fade-up">
+
+ <div class="timeline-date">
+
+ <h2>
+
+ 18
+
+ </h2>
+
+ <span>
+
+ JUL
+
+ </span>
+
+ </div>
+
+ <div class="timeline-content">
+
+ <span class="status confirmed">
+
+ Confirmed
+
+ </span>
+
+ <h3>
+
+ Mahakaleshwar Darshan
+
+ </h3>
+
+ <p>
+
+ Bhasma Aarti Entry • 04:00 AM
+
+ </p>
+
+ </div>
+
+ <button class="secondary-btn">
+
+ View Pass
+
+ </button>
+
+ </div>
+
+ <!-- Booking 2 -->
+
+ <div class="timeline-card glass-card"
+ data-aos="fade-up"
+ data-aos-delay="100">
+
+ <div class="timeline-date">
+
+ <h2>
+
+ 18
+
+ </h2>
+
+ <span>
+
+ JUL
+
+ </span>
+
+ </div>
+
+ <div class="timeline-content">
+
+ <span class="status upcoming">
+
+ Upcoming
+
+ </span>
+
+ <h3>
+
+ Hotel Check-In
+
+ </h3>
+
+ <p>
+
+ Hotel Imperial Grand • 12:00 PM
+
+ </p>
+
+ </div>
+
+ <button class="secondary-btn">
+
+ Booking Details
+
+ </button>
+
+ </div>
+
+ <!-- Booking 3 -->
+
+ <div class="timeline-card glass-card"
+ data-aos="fade-up"
+ data-aos-delay="200">
+
+ <div class="timeline-date">
+
+ <h2>
+
+ 19
+
+ </h2>
+
+ <span>
+
+ JUL
+
+ </span>
+
+ </div>
+
+ <div class="timeline-content">
+
+ <span class="status reserved">
+
+ Reserved
+
+ </span>
+
+ <h3>
+
+ Full-Day Taxi Tour
+
+ </h3>
+
+ <p>
+
+ Mahakal → Kal Bhairav → Mangalnath
+
+ </p>
+
+ </div>
+
+ <button class="secondary-btn">
+
+ Driver Details
+
+ </button>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ HOTEL RESERVATIONS
+==========================================================-->
+
+<section id="hotels"
+ class="dashboard-section">
+
+ <div class="section-header">
+
+ <h2>
+
+ Hotel Reservations
+
+ </h2>
+
+ <a href="hotels.html"
+ class="view-all">
+
+ View All
+
+ </a>
+
+ </div>
+
+ <div class="reservation-grid">
+
+ <!-- Hotel Card -->
+
+ <div class="reservation-card glass-card">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Hotel">
+
+ <div class="reservation-info">
+
+ <h3>
+
+ Hotel Imperial Grand
+
+ </h3>
+
+ <p>
+
+ ⭐ 4.8 • Deluxe Room
+
+ </p>
+
+ <ul>
+
+ <li>
+
+ <i class="fas fa-calendar"></i>
+
+ Check-in :
+ 18 July
+
+ </li>
+
+ <li>
+
+ <i class="fas fa-calendar-check"></i>
+
+ Check-out :
+ 20 July
+
+ </li>
+
+ </ul>
+
+ <div class="reservation-actions">
+
+ <button class="primary-btn">
+
+ View Voucher
+
+ </button>
+
+ <button class="outline-btn">
+
+ Cancel
+
+ </button>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ Darshan BOOKINGS
+==========================================================-->
+
+<section id=""
+ class="dashboard-section">
+
+ <div class="section-header">
+
+ <h2>
+
+ Darshan Tickets
+
+ </h2>
+
+ </div>
+
+ <div class="darshan-ticket glass-card">
+
+ <div class="ticket-left">
+
+ <img src="assets/icons/profile.jpeg" alt="Ujjain Trip Planner Logo">
+
+ </div>
+
+ <div class="ticket-center">
+
+ <h3>
+
+ Mahakaleshwar Darshan
+
+ </h3>
+
+ <p>
+
+ Date :
+ 18 July 2026
+
+ </p>
+
+ <p>
+
+ Time :
+ 04:00 AM
+
+ </p>
+
+ <span class="status confirmed">
+
+ Confirmed
+
+ </span>
+
+ </div>
+
+ <div class="ticket-right">
+
+ <button class="primary-btn">
+
+ Download Pass
+
+ </button>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ TAXI BOOKINGS
+==========================================================-->
+
+<section id="taxi"
+ class="dashboard-section">
+
+ <div class="section-header">
+
+ <h2>
+
+ Taxi Reservations
+
+ </h2>
+
+ </div>
+
+ <div class="taxi-booking glass-card">
+
+ <div class="booking-icon">
+
+ <i class="fas fa-taxi"></i>
+
+ </div>
+
+ <div class="booking-details">
+
+ <h3>
+
+ Premium Sedan
+
+ </h3>
+
+ <p>
+
+ Pickup :
+ Ujjain Railway Station
+
+ </p>
+
+ <p>
+
+ Destination :
+ Hotel Imperial Grand
+
+ </p>
+
+ <p>
+
+ Driver :
+ Rajesh Sharma
+
+ </p>
+
+ </div>
+
+ <div class="booking-actions">
+
+ <button class="primary-btn">
+
+ Track Taxi
+
+ </button>
+
+ </div>
+
+ </div>
+
+</section>
+
+<!--=========================================================
+ RESTAURANT RESERVATIONS
+==========================================================-->
+
+<section id="restaurants"
+ class="dashboard-section">
+
+ <div class="section-header">
+
+ <h2>
+
+ Restaurant Reservations
+
+ </h2>
+
+ </div>
+
+ <div class="restaurant-grid">
+
+ <!-- Restaurant -->
+
+ <div class="restaurant-booking glass-card">
+
+ <img src="assets/images/temples/mahakaleshwar.jpeg"
+ alt="Restaurant">
+
+ <div class="restaurant-info">
+
+ <h3>
+
+ Empire Restaurant
+
+ </h3>
+
+ <p>
+
+ North Indian • Family Dining
+
+ </p>
+
+ <ul>
+
+ <li>
+
+ <i class="fas fa-calendar"></i>
+
+ 18 July 2026
+
+ </li>
+
+ <li>
+
+ <i class="fas fa-clock"></i>
+
+ 08:00 PM
+
+ </li>
+
+ <li>
+
+ <i class="fas fa-users"></i>
+
+ 4 Guests
+
+ </li>
+
+ </ul>
+
+ <div class="reservation-actions">
+
+ <button class="primary-btn">
+
+ View Reservation
+
+ </button>
+
+ <button class="outline-btn">
+
+ Modify
+
+ </button>
+
+ </div>
+
+ </div>
+
+ </div>
+
+ </div>
+
+</section>
