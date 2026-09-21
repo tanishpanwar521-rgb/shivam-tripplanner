@@ -1,5 +1,5 @@
 /*=========================================================
-        UJJAIN TRIP PLANNER
+        Shivam Trip Planner
         calculator.js — Part 1A
 
     • Configuration
@@ -395,7 +395,7 @@ if(form){
 }
 
 /*=========================================================
-        UJJAIN TRIP PLANNER
+        Shivam Trip Planner
         calculator.js — Part 1B
 
     • Chart.js Initialization
@@ -427,7 +427,7 @@ function initializeChart(){
                 "Hotel",
                 "Food",
                 "Taxi",
-                "VIP Darshan",
+                "Darshan",
                 "Shopping",
                 "Miscellaneous"
 
@@ -674,7 +674,7 @@ document.addEventListener(
 );
 
 /*=========================================================
-        UJJAIN TRIP PLANNER
+        Shivam Trip Planner
         calculator.js — Part 1C
 
     • PDF Export
@@ -778,7 +778,7 @@ async function shareBudgetReport(){
 
 `My estimated Ujjain Trip Budget is ${formatCurrency(currentBudget.total)}.
 
-Generated using Ujjain Trip Planner.`;
+Generated using Shivam Trip Planner.`;
 
     if(navigator.share){
 
@@ -1047,7 +1047,7 @@ shareButton.innerHTML=
 }
 
 /*=========================================================
-        UJJAIN TRIP PLANNER
+        Shivam Trip Planner
         calculator.js — Part 1D
 
     • Page Loader
@@ -1438,7 +1438,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     console.log(
 
-        "%cUjjain Trip Planner Budget Calculator Loaded Successfully",
+        "%cShivam Trip Planner Budget Calculator Loaded Successfully",
 
         "color:#ff9800;font-size:15px;font-weight:bold;"
 

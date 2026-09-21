@@ -1,5 +1,5 @@
 /* =====================================================
-   UJJAIN TRIP PLANNER
+   Shivam Trip Planner
    Premium Luxury UI
    Part 1
 ===================================================== */
@@ -9086,10 +9086,8 @@ transform:translateY(-25px);
 ====================================================== */
 
 .darshan-hero{
-
     position:relative;
-
-    min-height:100vh;
+    min-height:60vh;
 
     display:flex;
 
@@ -18088,13 +18086,13 @@ END OF BLOG PAGE
 
 .temple-hero .hero-video, .darshan-hero .hero-video {
     object-fit: cover;
-    transform: scale(1.8); /* Zoom in to hide encoded black bars */
+    transform: scale(1.8);
 }
 
 
 .hero .hero-video, .calculator-hero .hero-video, .taxi-hero .hero-video {
     object-fit: cover;
-    transform: scale(1.8); /* Zoom in to hide encoded black bars uniformly across all hero videos */
+    transform: scale(1.8);
 }
 
 

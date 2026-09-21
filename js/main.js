@@ -1,5 +1,5 @@
 /*=========================================================
-    UJJAIN TRIP PLANNER
+    Shivam Trip Planner
     main.js
 
     PART 1A
@@ -86,7 +86,7 @@ const App = {
     init() {
 
         console.log(
-            "%cUjjain Trip Planner",
+            "%cShivam Trip Planner",
             "color:#ff9800;font-size:18px;font-weight:bold;"
         );
 
@@ -2724,7 +2724,7 @@ window.addEventListener(
 
         console.log(
 
-            "Closing Ujjain Trip Planner..."
+            "Closing Shivam Trip Planner..."
 
         );
 
@@ -2739,7 +2739,7 @@ window.addEventListener(
 console.log(
 
 `========================================
- UJJAIN TRIP PLANNER
+ Shivam Trip Planner
  Production Build
  JavaScript Loaded Successfully
 ========================================`

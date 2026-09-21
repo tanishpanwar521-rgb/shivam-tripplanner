@@ -1,7 +1,7 @@
 {
   "name": "ujjain-trip-planner-backend",
   "version": "1.0.0",
-  "description": "Backend API for Ujjain Trip Planner",
+  "description": "Backend API for Shivam Trip Planner",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

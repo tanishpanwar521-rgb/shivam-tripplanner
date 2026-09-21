@@ -1,5 +1,5 @@
 /*==========================================================
-    UJJAIN TRIP PLANNER
+    Shivam Trip Planner
     TAXI MODULE
 
     File : taxi.js
@@ -913,7 +913,7 @@ function initializeSmoothScroll() {
 
 function initializeTaxiPage() {
 
-    console.log("🚖 Ujjain Trip Planner - Taxi Module Loaded");
+    console.log("🚖 Shivam Trip Planner - Taxi Module Loaded");
 
     initializeAOS();
 

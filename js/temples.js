@@ -1,5 +1,5 @@
 /* ==========================================================
-   UJJAIN TRIP PLANNER
+   Shivam Trip Planner
    TEMPLES MODULE
    Part 1A
 ========================================================== */
@@ -681,7 +681,7 @@ function initializeTemplesPage() {
 
     console.log("======================================");
 
-    console.log(" UJJAIN TRIP PLANNER");
+    console.log(" Shivam Trip Planner");
 
     console.log(" Temples Module Loaded");
 

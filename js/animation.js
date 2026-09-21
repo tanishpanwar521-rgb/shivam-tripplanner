@@ -1,5 +1,5 @@
 /*=========================================================
-    UJJAIN TRIP PLANNER
+    Shivam Trip Planner
     animation.js
 
     PART 1A

@@ -1,5 +1,5 @@
 /*=========================================================
-    UJJAIN TRIP PLANNER
+    Shivam Trip Planner
     maps.js
 
     PART 1A

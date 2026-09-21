@@ -1,5 +1,5 @@
 /* ==========================================================
-   UJJAIN TRIP PLANNER
+   Shivam Trip Planner
    VIP DARSHAN MODULE
    Part 1A
 ========================================================== */
@@ -18,7 +18,7 @@ const VIP_CONFIG = {
 
     bookingTimeout: 1200,
 
-    defaultPackage: "VIP Darshan Pass"
+    defaultPackage: "Darshan Pass"
 
 };
 
@@ -31,7 +31,7 @@ const vipPackages = [
 {
     id:1,
 
-    name:"VIP Darshan Pass",
+    name:"Darshan Pass",
 
     price:499,
 
@@ -252,7 +252,7 @@ async function simulateBooking() {
 
     const token = localStorage.getItem('authToken');
     if (!token) {
-        alert('Please login to book a VIP Darshan.');
+        alert('Please login to book a Darshan.');
         window.location.href = 'login.html';
         return;
     }
@@ -299,7 +299,7 @@ async function simulateBooking() {
         vipState.bookingInProgress = false;
 
         if (res.ok) {
-            alert(`🎉 VIP Darshan Booked Successfully!\n\nBooking ID: ${data.booking.id}\nPackage: ${packageType}\nDate: ${bookingDate}\n\nConfirmation will be sent shortly.`);
+            alert(`🎉 Darshan Booked Successfully!\n\nBooking ID: ${data.booking.id}\nPackage: ${packageType}\nDate: ${bookingDate}\n\nConfirmation will be sent shortly.`);
             VIP_DOM.bookingForm.reset();
             window.location.href = 'dashboard.html';
         } else {
@@ -623,7 +623,7 @@ function initializeVIPPage() {
 
     console.log("=========================================");
 
-    console.log(" UJJAIN TRIP PLANNER");
+    console.log(" Shivam Trip Planner");
 
     console.log(" VIP DARSHAN MODULE");
 

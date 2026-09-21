@@ -1,5 +1,5 @@
 /*=========================================================
-    UJJAIN TRIP PLANNER
+    Shivam Trip Planner
     auth.js
 
     PART 1A
@@ -985,6 +985,6 @@ document.addEventListener(
 console.log(`
 =========================================
  Authentication Module Loaded
- Ujjain Trip Planner
+ Shivam Trip Planner
 =========================================
 `);
